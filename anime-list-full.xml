@@ -20911,7 +20911,7 @@
     <name>Tonari no Yarou</name>
   </anime>
   <anime anidbid="8583" tvdbid="254662" defaulttvdbseason="1" tmdbtv="42972" tmdbseason="1">
-    <name>Rinne no Lagrange: Flower Declaration of Your Heart</name>
+    <name>Rinne no Lagrange</name>
     <mapping-list>
       <mapping anidbseason="0" tvdbseason="0">;7-15;8-16;9-17;10-18;11-19;12-20;</mapping>
     </mapping-list>
@@ -21863,7 +21863,7 @@
     <name>Rui no Masaiban</name>
   </anime>
   <anime anidbid="8962" tvdbid="254662" defaulttvdbseason="2" tmdbtv="42972" tmdbseason="2">
-    <name>Rinne no Lagrange: Flower Declaration of Your Heart - Season 2</name>
+    <name>Rinne no Lagrange Season 2</name>
     <mapping-list>
       <mapping anidbseason="0" tvdbseason="0">;1-8;2-9;3-10;4-11;5-12;6-13;7-14;8-0;</mapping>
     </mapping-list>
@@ -22174,7 +22174,7 @@
     </mapping-list>
   </anime>
   <anime anidbid="9108" tvdbid="254662" defaulttvdbseason="0" tmdbtv="42972" tmdbseason="0">
-    <name>Rinne no Lagrange: Flower Declaration of Your Heart - Kamogawa Days</name>
+    <name>Rinne no Lagrange: Kamogawa Days</name>
     <mapping-list>
       <mapping anidbseason="0" tvdbseason="0">;1-0;2-0;</mapping>
       <mapping anidbseason="1" tvdbseason="0">;1-7;</mapping>
@@ -28564,9 +28564,9 @@
   <anime anidbid="12665" tvdbid="331753" defaulttvdbseason="1" tmdbtv="73223" tmdbseason="1">
     <name>Black Clover (2017)</name>
     <mapping-list>
+      <mapping anidbseason="0" tmdbseason="0">;1-2;2-0;</mapping>
       <mapping anidbseason="0" tvdbseason="0">;1-2;</mapping>
       <mapping anidbseason="0" tvdbseason="0" start="2" end="16" offset="9"/>
-      <mapping anidbseason="0" tmdbseason="0">;1-2;2-0;</mapping>
     </mapping-list>
   </anime>
   <anime anidbid="12673" tvdbid="328826" defaulttvdbseason="1" tmdbtv="72511" tmdbseason="1">
@@ -33093,7 +33093,7 @@
     <name>Seven Knights Revolution: Eiyuu no Keishousha</name>
   </anime>
   <anime anidbid="16041" tvdbid="396395" defaulttvdbseason="1" tmdbtv="118354" tmdbseason="1">
-    <name>Shan He Jian Xin</name>
+    <name>Shanhe Jian Xin</name>
   </anime>
   <anime anidbid="16047" tvdbid="hentai">
     <name>Bitch na In'ane-sama</name>
@@ -35848,9 +35848,6 @@
   <anime anidbid="18238" tvdbid="440820" defaulttvdbseason="1" tmdbtv="236994" tmdbseason="1">
     <name>Dragon Ball Daima</name>
   </anime>
-  <anime anidbid="18239" tvdbid="75941" defaulttvdbseason="0" tmdbtv="42671" tmdbseason="0">
-    <name>Elfen Lied: Tooriame nite Arui wa, Shoujo wa Ikani Shite Sono Shinjou ni Itatta ka? - Regenschauer</name>
-  </anime>
   <anime anidbid="18241" tvdbid="423653" defaulttvdbseason="0" tmdbtv="208493" tmdbseason="0">
     <name>Isekai de Cheat Skill o Te ni Shita Ore wa, Genjitsu Sekai o mo Musou Suru: Level Up wa Jinsei o Kaeta (2026)</name>
   </anime>
@@ -37723,7 +37720,7 @@
     <name>Uchi no Otouto-domo ga Sumimasen</name>
   </anime>
   <anime anidbid="19757" tvdbid="471756" defaulttvdbseason="1" tmdbtv="307705" tmdbseason="1">
-    <name>Code Geass: Hoshi Oi no Aspar</name>
+    <name>Code Geass: Hoshi Oi no Aspal</name>
   </anime>
   <anime anidbid="19760" tvdbid="471495" defaulttvdbseason="1">
     <name>Saijaku na Boku wa "Kabenuke Bug" de Nariagaru: Kabe o Surinuketara, Shokai Clear Houshuu o Mugen Kaishuu Dekimashita!</name>
@@ -37855,7 +37852,7 @@
     <name>Yuukyuu no Gusha Asley no, Kenja no Susume</name>
   </anime>
   <anime anidbid="19881" tvdbid="473642" defaulttvdbseason="1" tmdbtv="313346" tmdbseason="1">
-    <name>Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life o Ouka Suru. Ore wa Buki dake Janaku,  Arayuru Mono ni "Kyouka Point" o Fuyo Dekirushi, Ore no Ishi de Itsu demo Kouka o Kaijo Dekiru Kedo, Nokotta Hitotachi Daijoubu?</name>
+    <name>Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life o Ouka Suru. Ore wa Buki dake Janaku, Arayuru Mono ni "Kyouka Point" o Fuyo Dekirushi, Ore no Ishi de Itsu demo Kouka o Kaijo Dekiru Kedo, Nokotta Hitotachi Daijoubu?</name>
   </anime>
   <anime anidbid="19882" tvdbid="402033" defaulttvdbseason="4" tmdbtv="123542" tmdbseason="4">
     <name>Shiguang Dailiren III</name>
