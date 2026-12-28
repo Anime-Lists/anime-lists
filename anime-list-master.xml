@@ -5695,7 +5695,7 @@
   <anime anidbid="1548" tvdbid="198751" defaulttvdbseason="1" episodeoffset="" tmdbtv="101717" tmdbseason="1" tmdboffset="" tmdbid="" imdbid="">
     <name>Yuusha Tokkyuu Might Gaine</name>
   </anime>
-  <anime anidbid="1550" tvdbid="music video" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
+  <anime anidbid="1550" tvdbid="music video" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="399501" imdbid="tt4672356">
     <name>Clamp in Wonderland</name>
   </anime>
   <anime anidbid="1551" tvdbid="75000" defaulttvdbseason="1" episodeoffset="" tmdbtv="34802" tmdbseason="1" tmdboffset="" tmdbid="" imdbid="">
@@ -8654,8 +8654,12 @@
   <anime anidbid="2491" tvdbid="hentai" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
     <name>Natural Another</name>
   </anime>
-  <anime anidbid="2492" tvdbid="" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
+  <anime anidbid="2492" tvdbid="378858" defaulttvdbseason="1" episodeoffset="" tmdbtv="116071" tmdbseason="1" tmdboffset="1" tmdbid="" imdbid="">
     <name>Twinbee Paradise</name>
+    <mapping-list>
+      <mapping anidbseason="1" tmdbseason="0">;1-1;</mapping>
+      <mapping anidbseason="0" tmdbseason="0">;1-2;</mapping>
+    </mapping-list>
   </anime>
   <anime anidbid="2493" tvdbid="OVA" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="334210" imdbid="">
     <name>Greed</name>
@@ -11361,7 +11365,7 @@
   <anime anidbid="3546" tvdbid="movie" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="34775" imdbid="tt0185196">
     <name>Bobby ni Kubittake</name>
   </anime>
-  <anime anidbid="3547" tvdbid="" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
+  <anime anidbid="3547" tvdbid="" defaulttvdbseason="" episodeoffset="" tmdbtv="212914" tmdbseason="1" tmdboffset="" tmdbid="" imdbid="">
     <name>Super Zugan</name>
   </anime>
   <anime anidbid="3548" tvdbid="312723" defaulttvdbseason="1" episodeoffset="" tmdbtv="66569" tmdbseason="1" tmdboffset="" tmdbid="" imdbid="">
@@ -13356,7 +13360,7 @@
   <anime anidbid="4513" tvdbid="84369" defaulttvdbseason="1" episodeoffset="" tmdbtv="20736" tmdbseason="1" tmdboffset="" tmdbid="" imdbid="">
     <name>Kujibiki Unbalance (2006)</name>
   </anime>
-  <anime anidbid="4514" tvdbid="music video" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
+  <anime anidbid="4514" tvdbid="music video" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="410140" imdbid="tt4672394">
     <name>Clamp in Wonderland 2 1995-2006</name>
   </anime>
   <anime anidbid="4515" tvdbid="74796" defaulttvdbseason="0" episodeoffset="2" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="15575" imdbid="tt1105263">
@@ -14708,7 +14712,7 @@
   <anime anidbid="5010" tvdbid="OVA" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
     <name>Yume kara Samenai</name>
   </anime>
-  <anime anidbid="5012" tvdbid="" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
+  <anime anidbid="5012" tvdbid="481316" defaulttvdbseason="1" episodeoffset="" tmdbtv="307344" tmdbseason="1" tmdboffset="" tmdbid="" imdbid="">
     <name>Puttsun Make Love</name>
   </anime>
   <anime anidbid="5013" tvdbid="OVA" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
@@ -16096,7 +16100,7 @@
   <anime anidbid="5592" tvdbid="81768" defaulttvdbseason="3" episodeoffset="" tmdbtv="27438" tmdbseason="3" tmdboffset="" tmdbid="" imdbid="">
     <name>To Heart 2 ad</name>
   </anime>
-  <anime anidbid="5593" tvdbid="" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
+  <anime anidbid="5593" tvdbid="250317" defaulttvdbseason="2" episodeoffset="" tmdbtv="34075" tmdbseason="2" tmdboffset="" tmdbid="" imdbid="">
     <name>Yes! Precure 5 Go Go!</name>
   </anime>
   <anime anidbid="5594" tvdbid="hentai" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
@@ -37263,7 +37267,7 @@
   <anime anidbid="13471" tvdbid="" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
     <name>AOTU Shijie Di Er Ji</name>
   </anime>
-  <anime anidbid="13472" tvdbid="" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
+  <anime anidbid="13472" tvdbid="78914" defaulttvdbseason="0" episodeoffset="5" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="579562,579564,579567" imdbid="tt8540762,tt8541044,tt8541138">
     <name>Fullmetal Panic! (Director's Cut)</name>
   </anime>
   <anime anidbid="13473" tvdbid="343237" defaulttvdbseason="2" episodeoffset="" tmdbtv="74018" tmdbseason="2" tmdboffset="" tmdbid="" imdbid="">
@@ -38952,11 +38956,11 @@
   <anime anidbid="14063" tvdbid="358180" defaulttvdbseason="1" episodeoffset="" tmdbtv="85841" tmdbseason="1" tmdboffset="" tmdbid="" imdbid="">
     <name>Gunjou no Magmell</name>
   </anime>
-  <anime anidbid="14064" tvdbid="328827" defaulttvdbseason="0" episodeoffset="7" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="542507,843267,893250" imdbid="tt8354164,tt14031960,tt23638846">
+  <anime anidbid="14064" tvdbid="328827" defaulttvdbseason="0" episodeoffset="7" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="542507,843267,893250,1438229" imdbid="tt8354164,tt14031960,tt23638846,tt35720302">
     <name>Princess Principal: Crown Handler</name>
     <mapping-list>
-      <mapping anidbseason="0" tvdbseason="0">;1-10;2-11;3-13;4-0;5-0;6-0;7-0;8-0;9-0;10-0;11-0;12-0;</mapping>
-      <mapping anidbseason="1" tvdbseason="0">;3-12;</mapping>
+      <mapping anidbseason="0" tvdbseason="0">;1-10;2-11;3-13;4-15;5-0;6-0;7-0;8-0;9-0;10-0;11-0;12-0;13-0;14-0;15-0;</mapping>
+      <mapping anidbseason="1" tvdbseason="0">;3-12;4-14;</mapping>
     </mapping-list>
   </anime>
   <anime anidbid="14065" tvdbid="" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
@@ -47787,7 +47791,7 @@
   <anime anidbid="17268" tvdbid="movie" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="950863" imdbid="">
     <name>Bokura no Yoake</name>
   </anime>
-  <anime anidbid="17269" tvdbid="" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
+  <anime anidbid="17269" tvdbid="75869" defaulttvdbseason="0" episodeoffset="" tmdbtv="8859" tmdbseason="0" tmdboffset="" tmdbid="" imdbid="">
     <name>Mahou Sensei Negima!: Introduction Film</name>
   </anime>
   <anime anidbid="17270" tvdbid="" defaulttvdbseason="" episodeoffset="" tmdbtv="" tmdbseason="" tmdboffset="" tmdbid="" imdbid="">
@@ -51469,6 +51473,10 @@
   </anime>
   <anime anidbid="18562" tvdbid="431162" defaulttvdbseason="2" episodeoffset="" tmdbtv="220542" tmdbseason="1" tmdboffset="24" tmdbid="" imdbid="">
     <name>Kusuriya no Hitorigoto (2025)</name>
+    <mapping-list>
+      <mapping anidbseason="0" tvdbseason="0" start="1" end="22" offset="24">;23-49;24-50;25-47;26-48;27-0;28-0;</mapping>
+      <mapping anidbseason="0" tmdbseason="0" start="1" end="22" offset="24">;23-49;24-50;25-47;26-48;27-0;28-0;</mapping>
+    </mapping-list>
   </anime>
   <anime anidbid="18563" tvdbid="422728" defaulttvdbseason="2" episodeoffset="" tmdbtv="206630" tmdbseason="2" tmdboffset="" tmdbid="" imdbid="">
     <name>Sasaki to P-chan Season 2</name>
@@ -53930,6 +53938,10 @@
   </anime>
   <anime anidbid="19444" tvdbid="431162" defaulttvdbseason="3" episodeoffset="" tmdbtv="220542" tmdbseason="1" tmdboffset="48" tmdbid="" imdbid="">
     <name>Kusuriya no Hitorigoto (2026)</name>
+    <mapping-list>
+      <mapping anidbseason="0" tvdbseason="0" start="1" end="11" offset="51">;12-64;13-0;</mapping>
+      <mapping anidbseason="0" tmdbseason="0" start="1" end="10" offset="50">;11-62;12-63;13-0;</mapping>
+    </mapping-list>
   </anime>
   <anime anidbid="19445" tvdbid="384541" defaulttvdbseason="2" episodeoffset="" tmdbtv="105248" tmdbseason="2" tmdboffset="" tmdbid="" imdbid="">
     <name>Cyberpunk: Edgerunners II</name>
