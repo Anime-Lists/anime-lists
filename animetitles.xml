@@ -12095,6 +12095,7 @@
     <title type="short" xml:lang="en">GoD</title>
     <title type="syn" xml:lang="en">Takegami: War God</title>
     <title type="syn" xml:lang="ja">暗黒神伝承 武神</title>
+    <title type="syn" xml:lang="ja">暗黒神伝承 武神 ～十六夜情話～</title>
     <title type="syn" xml:lang="x-jat">Ankoku Shinden Takegami</title>
     <title type="syn" xml:lang="x-jat">Takegami</title>
   </anime>
@@ -21257,6 +21258,7 @@
   <anime aid="1934">
     <title type="main" xml:lang="x-jat">Video Senshi Laserion</title>
     <title type="official" xml:lang="es">Laserion: Juegos de guerra electrónicos</title>
+    <title type="official" xml:lang="es-419">El Super Lasser</title>
     <title type="official" xml:lang="it">Laserion</title>
     <title type="official" xml:lang="ja">ビデオ戦士レザリオン</title>
     <title type="short" xml:lang="x-jat">Laserion</title>
@@ -23635,6 +23637,7 @@
     <title type="official" xml:lang="de">Die kleine Meerjungfrau</title>
     <title type="official" xml:lang="en">Hans Christian Anderson`s The Little Mermaid</title>
     <title type="official" xml:lang="es">La Pequeña Sirenita</title>
+    <title type="official" xml:lang="fr">Marina, la Petite Sirène</title>
     <title type="official" xml:lang="hu">A kis hableány</title>
     <title type="official" xml:lang="ja">アンデルセン童話 にんぎょ姫</title>
     <title type="official" xml:lang="pl">Przygody Syrenki</title>
@@ -31419,8 +31422,8 @@
   </anime>
   <anime aid="3365">
     <title type="main" xml:lang="x-jat">Mei to Koneko Bus</title>
+    <title type="official" xml:lang="en">Mei and the Baby Cat Bus</title>
     <title type="official" xml:lang="ja">めいとこねこバス</title>
-    <title type="syn" xml:lang="en">Mei and the Baby Cat Bus</title>
     <title type="syn" xml:lang="en">Mei and the Kitten Bus</title>
     <title type="syn" xml:lang="en">Mei and the Kittenbus</title>
     <title type="syn" xml:lang="ru">Мэй и Кот-автобус</title>
@@ -32725,8 +32728,8 @@
   <anime aid="3525">
     <title type="card" xml:lang="ja">輪奸学園 「やめてっ! ...お母さん, 見ないで!」</title>
     <title type="card" xml:lang="x-jat">Rinkan Gakuen: "Yamete! ...Okaasan, Minaide!"</title>
-    <title type="main" xml:lang="x-jat">Rinkan Gakuen</title>
-    <title type="official" xml:lang="ja">輪奸学園</title>
+    <title type="main" xml:lang="x-jat">Rinkan Gakuen: Shojo to Jukuzuma no Misao o Fuminijire!</title>
+    <title type="official" xml:lang="ja">輪奸学園 処女と熟妻の操を踏みにじれ!</title>
     <title type="official" xml:lang="zh-Hans">轮奸学园</title>
     <title type="syn" xml:lang="en">Gangrape School</title>
     <title type="syn" xml:lang="ko">윤간학원</title>
@@ -35317,19 +35320,20 @@
   </anime>
   <anime aid="4103">
     <title type="main" xml:lang="x-jat">Yadosagashi</title>
+    <title type="official" xml:lang="en">House Hunting</title>
     <title type="official" xml:lang="ja">やどさがし</title>
-    <title type="syn" xml:lang="en">House Hunting</title>
     <title type="syn" xml:lang="en">Looking for a Home</title>
   </anime>
   <anime aid="4104">
     <title type="main" xml:lang="x-jat">Hoshi o Katta Hi</title>
+    <title type="official" xml:lang="en">The Day I Bought a Star</title>
     <title type="official" xml:lang="ja">星をかった日</title>
-    <title type="syn" xml:lang="en">The Day I Bought a Star</title>
     <title type="syn" xml:lang="en">The Day I Cropped a Star</title>
     <title type="syn" xml:lang="x-jat">Hoshi wo Katta Hi</title>
   </anime>
   <anime aid="4105">
     <title type="main" xml:lang="x-jat">Mizugumo Monmon</title>
+    <title type="official" xml:lang="en">Mon Mon the Water Spider</title>
     <title type="official" xml:lang="ja">水グモもんもん</title>
     <title type="syn" xml:lang="en">Water Spider Monmon</title>
   </anime>
@@ -36889,6 +36893,7 @@
     <title type="official" xml:lang="fr">Jack et le haricot magique</title>
     <title type="official" xml:lang="ja">ジャックと豆の木</title>
     <title type="official" xml:lang="pl">Jaś i Czarodziejska Fasola</title>
+    <title type="official" xml:lang="pt-BR">João e o Pé de Feijão</title>
     <title type="official" xml:lang="ro">Jack şi vrejul de fasole</title>
     <title type="official" xml:lang="ru">Джек в стране чудес</title>
     <title type="syn" xml:lang="pl">Jaś i Magiczna Fasola</title>
@@ -39878,8 +39883,8 @@
   </anime>
   <anime aid="4756">
     <title type="kana" xml:lang="ja">じんぞうこんちゅうカブトボーグ ビクトリーバイビクトリー</title>
-    <title type="main" xml:lang="x-jat">Jinzou Konchuu Kabutoborg VxV</title>
-    <title type="official" xml:lang="ja">人造昆虫カブトボーグ VxV</title>
+    <title type="main" xml:lang="x-jat">Jinzou Konchuu Kabutoborg Victory x Victory</title>
+    <title type="official" xml:lang="ja">人造昆虫カブトボーグ V×V</title>
     <title type="official" xml:lang="zh-Hans">人造昆虫KABUTOBORG V×V</title>
     <title type="short" xml:lang="x-jat">kabutoborg</title>
     <title type="syn" xml:lang="en">Artificial Insect Kabutoborg</title>
@@ -55624,7 +55629,7 @@
     <title type="main" xml:lang="x-jat">Evangelion Shin Gekijouban: Q</title>
     <title type="official" xml:lang="ar">.إيفانجيليون:3،33 أنت (لا) تستطيع الإعادة</title>
     <title type="official" xml:lang="da">EVANGELION:3.33 DU KAN (IKKE) GØRE DET OM.</title>
-    <title type="official" xml:lang="de">Evangelion 3.33: You can (not) redo</title>
+    <title type="official" xml:lang="de">Evangelion: 3.33 - You can (not) redo</title>
     <title type="official" xml:lang="en">Evangelion: 3.0 You Can (Not) Redo</title>
     <title type="official" xml:lang="fr">Evangelion: 3.0 You Can (Not) Redo</title>
     <title type="official" xml:lang="he">.אוונגליון 3: (אי) אפשר לחזור</title>
@@ -57564,9 +57569,9 @@
   <anime aid="7904">
     <title type="main" xml:lang="x-jat">T.P. Sakura: Time Paladin Sakura</title>
     <title type="official" xml:lang="ja">T.P.さくら 時空樹防衛戦</title>
-    <title type="short" xml:lang="x-jat">dacapo (2010)</title>
     <title type="syn" xml:lang="ja">T.P.さくら ~タイムパラディンさくら~</title>
     <title type="syn" xml:lang="ru">Х.В. Сакура: Хранительница Времени Сакура</title>
+    <title type="syn" xml:lang="x-jat">T.P. Sakura - Time Paladin Sakura - Jikū Bōeisen</title>
   </anime>
   <anime aid="7906">
     <title type="main" xml:lang="x-jat">Gekijouban 3D Atashinchi: Jounetsu no Chou Chounouryoku Haha Daibousou</title>
@@ -58104,7 +58109,7 @@
     <title type="official" xml:lang="ja">アマナツ</title>
   </anime>
   <anime aid="7998">
-    <title type="main" xml:lang="x-jat">Ore wa Kanojo o Shinjiteru!</title>
+    <title type="main" xml:lang="x-jat">Ore wa Kanojo o Shinjiteru! Second Virgin</title>
     <title type="official" xml:lang="ja">俺は彼女を信じてる!</title>
     <title type="syn" xml:lang="en">I Trust My Girlfriend!</title>
     <title type="syn" xml:lang="fr">J`ai confiance en ma copine!</title>
@@ -66123,7 +66128,7 @@
     <title type="official" xml:lang="zh-Hans">AKB0048 next stage</title>
   </anime>
   <anime aid="9331">
-    <title type="main" xml:lang="x-jat">Gogo no Kouchou: Junai Mellow yori</title>
+    <title type="main" xml:lang="x-jat">Gogo no Kouchou: Jun`ai Mellow yori</title>
     <title type="official" xml:lang="ja">午後の紅潮 ~純愛メロウより~</title>
     <title type="syn" xml:lang="en">Afternoon Blush: More than Just Pure Love Mellow</title>
     <title type="syn" xml:lang="ko">오후의 홍조 ~순애메로우보다</title>
@@ -66420,8 +66425,8 @@
   </anime>
   <anime aid="9378">
     <title type="main" xml:lang="x-jat">Takarasagashi</title>
+    <title type="official" xml:lang="en">Treasure Hunting</title>
     <title type="official" xml:lang="ja">たからさがし</title>
-    <title type="syn" xml:lang="en">Treasure Hunting</title>
     <title type="syn" xml:lang="x-jat">Takara Sagashi</title>
     <title type="syn" xml:lang="x-jat">Takara-sagashi</title>
   </anime>
@@ -67045,6 +67050,7 @@
     <title type="official" xml:lang="ja">神さまのいない日曜日</title>
     <title type="official" xml:lang="zh-Hans">神不在的星期天</title>
     <title type="official" xml:lang="zh-Hant">神不在的星期天</title>
+    <title type="short" xml:lang="ja">神ない</title>
     <title type="short" xml:lang="x-jat">kami-nai</title>
     <title type="short" xml:lang="x-jat">kaminai</title>
     <title type="syn" xml:lang="bg">В неделя Господ няма</title>
@@ -67255,7 +67261,7 @@
     <title type="short" xml:lang="x-jat">danbun</title>
   </anime>
   <anime aid="9511">
-    <title type="main" xml:lang="x-jat">Soushi Souai: Junai Mellow yori</title>
+    <title type="main" xml:lang="x-jat">Soushi Souai: Jun`ai Mellow yori</title>
     <title type="official" xml:lang="ja">窓視相愛 ~純愛メロウより~</title>
     <title type="official" xml:lang="ko">창문 시상 사랑 ~순애 멜로우보다~</title>
   </anime>
@@ -69079,6 +69085,7 @@
   <anime aid="9826">
     <title type="main" xml:lang="x-jat">Shingeki no Kyojin OAD</title>
     <title type="official" xml:lang="de">Attack on Titan OAD</title>
+    <title type="official" xml:lang="fr">L`Attaque des Titans (OAD)</title>
     <title type="official" xml:lang="ja">進撃の巨人 OAD</title>
     <title type="official" xml:lang="zh-Hans">进击的巨人 OAD</title>
     <title type="short" xml:lang="en">aot ova</title>
@@ -75623,6 +75630,7 @@
     <title type="official" xml:lang="it">L`attacco dei Giganti - Seconda stagione</title>
     <title type="official" xml:lang="ja">進撃の巨人 attack on titan Season 2</title>
     <title type="official" xml:lang="ko">진격의 거인 2</title>
+    <title type="official" xml:lang="pl">Atak Tytanów Sezon 2</title>
     <title type="official" xml:lang="ru">Атака титанов 2 сезон</title>
     <title type="official" xml:lang="th">ผ่าพิภพไททัน ภาคที่ 2</title>
     <title type="official" xml:lang="vi">Đại chiến Titan Phần 2</title>
@@ -82842,6 +82850,7 @@
     <title type="official" xml:lang="ko">너의 목소리</title>
     <title type="short" xml:lang="x-jat">Kimikoe</title>
     <title type="syn" xml:lang="ar">أريد أن أوصل صوتك</title>
+    <title type="syn" xml:lang="en">I Want to Deliver Your Voice</title>
     <title type="syn" xml:lang="x-jat">Kimi no Koe wo Todoketai</title>
   </anime>
   <anime aid="12094">
@@ -84893,8 +84902,8 @@
   </anime>
   <anime aid="12474">
     <title type="main" xml:lang="x-jat">Kemushi no Boro</title>
+    <title type="official" xml:lang="en">Boro the Caterpillar</title>
     <title type="official" xml:lang="ja">毛虫のボロ</title>
-    <title type="syn" xml:lang="en">Boro the Caterpillar</title>
   </anime>
   <anime aid="12477">
     <title type="main" xml:lang="x-jat">Kimi no Mana wa Rina Witch</title>
@@ -85374,6 +85383,7 @@
   </anime>
   <anime aid="12554">
     <title type="main" xml:lang="x-jat">Hajimete no Gal</title>
+    <title type="official" xml:lang="de">My First Girlfriend Is a Gal</title>
     <title type="official" xml:lang="en">My First Girlfriend Is a Gal</title>
     <title type="official" xml:lang="ja">はじめてのギャル</title>
     <title type="official" xml:lang="ru">Моя первая модница</title>
@@ -90832,6 +90842,7 @@
     <title type="official" xml:lang="de">Re:ZERO -Starting Life in Another World- OVAs</title>
     <title type="official" xml:lang="en">Re:Zero - Starting Life in Another World (2018)</title>
     <title type="official" xml:lang="ja">Re:ゼロから始める異世界生活 (2018)</title>
+    <title type="official" xml:lang="pl">Re:Zero - Życie w innym świecie od zera</title>
     <title type="official" xml:lang="ru">Re:Zero — жизнь с нуля в другом мире OVA</title>
     <title type="official" xml:lang="zh-Hans">Re: 从零开始的异世界生活 剧场版</title>
     <title type="official" xml:lang="zh-Hant">Re：從零開始的異世界生活 OVA</title>
@@ -91083,7 +91094,7 @@
     <title type="official" xml:lang="zh-Hans">择天记</title>
     <title type="syn" xml:lang="en">Fighter of Destiny</title>
     <title type="syn" xml:lang="en">Fighter of the Destiny</title>
-    <title type="syn" xml:lang="en">Fighter of the Destiny SS1</title>
+    <title type="syn" xml:lang="en">Fighter of the Destiny S1</title>
     <title type="syn" xml:lang="en">Way of Choices Season 1</title>
     <title type="syn" xml:lang="pt">O Escolhido do Céu 1T</title>
     <title type="syn" xml:lang="zh-Hans">择天记 第一季</title>
@@ -91181,7 +91192,7 @@
     <title type="short" xml:lang="x-jat">fmws ova</title>
   </anime>
   <anime aid="13479">
-    <title type="main" xml:lang="x-jat">Gekijouban Katsugeki/Touken Ranbu</title>
+    <title type="main" xml:lang="x-jat">Gekijouban Katsugeki: Touken Ranbu</title>
     <title type="official" xml:lang="ja">劇場版 活撃/刀剣乱舞</title>
     <title type="short" xml:lang="x-jat">tourabu: katsugeki movie</title>
   </anime>
@@ -91716,7 +91727,7 @@
     <title type="official" xml:lang="es-CA">El noi i l`ocell</title>
     <title type="official" xml:lang="et">Poiss ja haigur</title>
     <title type="official" xml:lang="fi">Poika ja haikara</title>
-    <title type="official" xml:lang="fr">Le Garçon et le Héron</title>
+    <title type="official" xml:lang="fr">Le garçon et le héron</title>
     <title type="official" xml:lang="he">הילד והאנפה</title>
     <title type="official" xml:lang="hi">द बॉय ऐंड द हेरन</title>
     <title type="official" xml:lang="hr">Dječak i čaplja</title>
@@ -94334,6 +94345,7 @@
     <title type="main" xml:lang="x-jat">Vinland Saga</title>
     <title type="official" xml:lang="ar">ملحمة فينلاند</title>
     <title type="official" xml:lang="en">Vinland Saga</title>
+    <title type="official" xml:lang="fr">Vinland Saga</title>
     <title type="official" xml:lang="he">סאגת וינלנד</title>
     <title type="official" xml:lang="ja">ヴィンランド・サガ</title>
     <title type="official" xml:lang="ko">빈란드 사가</title>
@@ -94354,6 +94366,7 @@
     <title type="official" xml:lang="ar">دورورو</title>
     <title type="official" xml:lang="en">Dororo (2019)</title>
     <title type="official" xml:lang="es-419">Dororo (2019)</title>
+    <title type="official" xml:lang="fr">Dororo</title>
     <title type="official" xml:lang="he">דורורו</title>
     <title type="official" xml:lang="it">Dororo</title>
     <title type="official" xml:lang="ja">どろろ (2019)</title>
@@ -94367,6 +94380,7 @@
   <anime aid="13947">
     <title type="main" xml:lang="x-jat">Pet</title>
     <title type="official" xml:lang="en">Pet</title>
+    <title type="official" xml:lang="fr">Pet</title>
     <title type="official" xml:lang="ja">pet</title>
     <title type="syn" xml:lang="ja">ペット</title>
     <title type="syn" xml:lang="ru">Питомец</title>
@@ -96357,6 +96371,7 @@
     <title type="official" xml:lang="es">Destellos del mañana</title>
     <title type="official" xml:lang="es-419">Destellos del mañana</title>
     <title type="official" xml:lang="ja">二十世紀電氣目録-ユーレカ・エヴリカ-</title>
+    <title type="official" xml:lang="zh-Hant">二十世紀電氣目錄</title>
     <title type="syn" xml:lang="en">Sparks of Tomorrow</title>
     <title type="syn" xml:lang="x-jat">Nijusseiki Denki Mokuroku: Eureka Evrika</title>
   </anime>
@@ -97128,8 +97143,7 @@
   <anime aid="14373">
     <title type="main" xml:lang="x-zht">Xiao Lu He Xiao Lan</title>
     <title type="official" xml:lang="zh-Hans">小绿和小蓝</title>
-    <title type="short" xml:lang="en">Beryl and Sapphire</title>
-    <title type="syn" xml:lang="x-unk">https://www.imdb.com/title/tt35634364/?ref_=fn_t_1</title>
+    <title type="syn" xml:lang="en">Beryl and Sapphire</title>
     <title type="syn" xml:lang="x-zht">Lu Lan Beryl and Sapphire</title>
     <title type="syn" xml:lang="zh-Hans">绿蓝 Beryl and Sapphire</title>
   </anime>
@@ -101818,8 +101832,8 @@
     <title type="syn" xml:lang="ru">Маска героя 2</title>
   </anime>
   <anime aid="15022">
-    <title type="main" xml:lang="x-jat">Naedoko Demon`s Ground</title>
-    <title type="official" xml:lang="ja">苗床デモンズグラウンド</title>
+    <title type="main" xml:lang="x-jat">Naedoko Demon`s Ground: Naraku no Harami Hime</title>
+    <title type="official" xml:lang="ja">苗床デモンズグラウンド～奈落の孕姫～</title>
     <title type="syn" xml:lang="en">Demon Nursery: The Pregnant Princess of the Abyss</title>
     <title type="syn" xml:lang="fr">Les Profondeurs de Naedoko – Dame de la fécondité</title>
     <title type="syn" xml:lang="ko">네도코 악마의 땅</title>
@@ -103449,6 +103463,7 @@
   <anime aid="15292">
     <title type="main" xml:lang="x-zht">Dajiao Niu Meng Gongchang</title>
     <title type="official" xml:lang="zh-Hans">大角牛梦工场</title>
+    <title type="syn" xml:lang="x-unk">https://myanimelist.net/anime/44177/Dajiao_Niu_Meng_Gongchang</title>
   </anime>
   <anime aid="15293">
     <title type="main" xml:lang="x-jat">Honzuki no Gekokujou: Shisho ni Naru Tame ni wa Shudan o Erande Iraremasen (2020)</title>
@@ -105963,7 +105978,6 @@
     <title type="main" xml:lang="x-jat">PokeToon</title>
     <title type="official" xml:lang="en">PokeToon</title>
     <title type="official" xml:lang="ja">POKÉTOON</title>
-    <title type="short" xml:lang="x-jat">pm ona: poketoon</title>
   </anime>
   <anime aid="15627">
     <title type="main" xml:lang="x-jat">Osomatsu-san (2020)</title>
@@ -107030,6 +107044,7 @@
     <title type="official" xml:lang="zh-Hans">月光下的异世界之旅</title>
     <title type="official" xml:lang="zh-Hant">月光下的異世界之旅</title>
     <title type="short" xml:lang="x-jat">tsukimichi</title>
+    <title type="syn" xml:lang="en">Moon-led Journey Across Another World</title>
   </anime>
   <anime aid="15798">
     <title type="main" xml:lang="x-jat">#Compass</title>
@@ -108835,6 +108850,7 @@
     <title type="main" xml:lang="x-jat">Leadale no Daichi nite</title>
     <title type="official" xml:lang="de">In the Land of Leadale</title>
     <title type="official" xml:lang="en">In the Land of Leadale</title>
+    <title type="official" xml:lang="fr">In the Land of Leadale</title>
     <title type="official" xml:lang="ja">リアデイルの大地にて</title>
     <title type="official" xml:lang="ru">На просторах Лидейла</title>
     <title type="official" xml:lang="zh-Hant">里亞德錄大地</title>
@@ -110363,6 +110379,8 @@
     <title type="main" xml:lang="x-jat">Given: Uragawa no Sonzai</title>
     <title type="official" xml:lang="en">Given: On the Other Hand</title>
     <title type="official" xml:lang="ja">ギヴン うらがわの存在</title>
+    <title type="syn" xml:lang="x-unk">https://www.imdb.com/title/tt17079046/</title>
+    <title type="syn" xml:lang="x-unk">https://www.themoviedb.org/movie/1507294</title>
   </anime>
   <anime aid="16358">
     <title type="main" xml:lang="x-jat">Ao Ashi</title>
@@ -111115,14 +111133,6 @@
   <anime aid="16463">
     <title type="main" xml:lang="en">Glass The Movie</title>
     <title type="official" xml:lang="ja">Glass The Movie</title>
-  </anime>
-  <anime aid="16464">
-    <title type="main" xml:lang="en">Glass</title>
-    <title type="official" xml:lang="ja">Glass</title>
-  </anime>
-  <anime aid="16465">
-    <title type="main" xml:lang="en">New Glass</title>
-    <title type="official" xml:lang="ja">New Glass</title>
   </anime>
   <anime aid="16466">
     <title type="main" xml:lang="x-zht">Xi Yang Yang Yu Hui Tailang: Kaixin Riji</title>
@@ -112184,6 +112194,7 @@
   </anime>
   <anime aid="16662">
     <title type="main" xml:lang="x-zht">An Ling Yu Shi Di Qi</title>
+    <title type="official" xml:lang="en">Stitch &amp; Ai</title>
     <title type="official" xml:lang="zh-Hans">安玲与史迪奇</title>
   </anime>
   <anime aid="16663">
@@ -112496,7 +112507,7 @@
     <title type="official" xml:lang="zh-Hans">汉化日记 第二季</title>
   </anime>
   <anime aid="16721">
-    <title type="main" xml:lang="x-zht">Hei Mao Jing Zhan Zhi Fei Cui Zhi Xing</title>
+    <title type="main" xml:lang="x-zht">Hei Mao Jing Zhang: Zhi Fei Cui Zhi Xing</title>
     <title type="official" xml:lang="zh-Hans">黑猫警长之翡翠之星</title>
   </anime>
   <anime aid="16722">
@@ -112848,6 +112859,8 @@
     <title type="official" xml:lang="zh-Hans">月光下的异世界之旅 第二幕</title>
     <title type="official" xml:lang="zh-Hant">月光下的異世界之旅 第二幕</title>
     <title type="short" xml:lang="x-jat">tsukimichi 2</title>
+    <title type="syn" xml:lang="en">Moon-led Journey Across Another World Second Act</title>
+    <title type="syn" xml:lang="en">Tsukimichi: Moonlit Fantasy Act Two</title>
   </anime>
   <anime aid="16787">
     <title type="main" xml:lang="x-zht">Konglong Baobei Zhi Longshen Yongshi</title>
@@ -113338,18 +113351,26 @@
   <anime aid="16866">
     <title type="main" xml:lang="x-jat">Shenmi Shijie Lixian Ji</title>
     <title type="official" xml:lang="zh">神秘世界历险记</title>
+    <title type="syn" xml:lang="en">Peculiar Kin</title>
+    <title type="syn" xml:lang="en">Yugo Lala</title>
   </anime>
   <anime aid="16867">
     <title type="main" xml:lang="x-zht">Shenmi Shijie Lixian Ji 2</title>
     <title type="official" xml:lang="zh">神秘世界历险记2</title>
+    <title type="syn" xml:lang="en">Peculiar Kin 2</title>
+    <title type="syn" xml:lang="en">Yugo Lala 2</title>
   </anime>
   <anime aid="16868">
     <title type="main" xml:lang="x-zht">Shenmi Shijie Lixian Ji 3</title>
     <title type="official" xml:lang="zh">神秘世界历险记3</title>
+    <title type="syn" xml:lang="en">Peculiar Kin 3</title>
+    <title type="syn" xml:lang="en">Yugo Lala 3</title>
   </anime>
   <anime aid="16869">
     <title type="main" xml:lang="x-zht">Shenmi Shijie Lixian Ji 4</title>
     <title type="official" xml:lang="zh">神秘世界历险记4</title>
+    <title type="syn" xml:lang="en">Peculiar Kin 4</title>
+    <title type="syn" xml:lang="en">Yugo Lala 4</title>
   </anime>
   <anime aid="16870">
     <title type="main" xml:lang="x-jat">Kidou Senshi Gundam UC Perfectibility Special Movie: Until-L</title>
@@ -113955,6 +113976,7 @@
     <title type="official" xml:lang="pl">Zew nocy</title>
     <title type="official" xml:lang="zh-Hans">彻夜之歌</title>
     <title type="official" xml:lang="zh-Hant">徹夜之歌</title>
+    <title type="short" xml:lang="en">COTN</title>
     <title type="syn" xml:lang="ar">نداء الليل</title>
     <title type="syn" xml:lang="ru">Песнь ночных сов</title>
   </anime>
@@ -114389,7 +114411,7 @@
     <title type="main" xml:lang="x-zht">Shaonian Ge Xing: Fenghuaxueyue Pian (2022)</title>
     <title type="official" xml:lang="zh-Hans">少年歌行 风花雪月篇 (2022)</title>
     <title type="syn" xml:lang="en">Great Journey of Teenagers 2nd Season Part 2</title>
-    <title type="syn" xml:lang="en">Youths and Golden Coffin 2</title>
+    <title type="syn" xml:lang="en">Youths and Golden Coffin 2 Part 2</title>
     <title type="syn" xml:lang="x-unk">Shao Nian Ge Xing 2nd Season Part 2</title>
   </anime>
   <anime aid="17033">
@@ -114757,6 +114779,7 @@
     <title type="official" xml:lang="ja">蒼穹のファフナー BEHIND THE LINE</title>
     <title type="official" xml:lang="zh-Hans">苍穹之法芙娜 BEHIND THE LINE</title>
     <title type="syn" xml:lang="en">Dead Aggressor: Behind the Line</title>
+    <title type="syn" xml:lang="x-jat">Soukyuu no Fafner Dead Aggressor - Behind the Line</title>
   </anime>
   <anime aid="17085">
     <title type="main" xml:lang="x-zht">Shen Wu Tianzun</title>
@@ -115525,22 +115548,6 @@
     <title type="syn" xml:lang="ja">ニーア オートマタ Ver1.1a</title>
     <title type="syn" xml:lang="ko">니어 오토마타 버전1.1a</title>
   </anime>
-  <anime aid="17215">
-    <title type="main" xml:lang="en">Battlefield of the Crazy Empresses (2020)</title>
-    <title type="official" xml:lang="zh">战神狂妃：凤倾天下</title>
-  </anime>
-  <anime aid="17216">
-    <title type="main" xml:lang="en">Conspiracy of Love (2019)</title>
-    <title type="official" xml:lang="zh">谋爱上瘾</title>
-  </anime>
-  <anime aid="17217">
-    <title type="main" xml:lang="en">Favour (2020)</title>
-    <title type="official" xml:lang="zh">宠宠欲动 第1季</title>
-  </anime>
-  <anime aid="17218">
-    <title type="main" xml:lang="en">Feel the Fairies (2020)</title>
-    <title type="official" xml:lang="zh">朝堂有妖气</title>
-  </anime>
   <anime aid="17219">
     <title type="main" xml:lang="x-jat">Kagami no Kojou</title>
     <title type="official" xml:lang="en">Lonely Castle in the Mirror</title>
@@ -115856,7 +115863,7 @@
     <title type="syn" xml:lang="en">Break of Dawn</title>
   </anime>
   <anime aid="17269">
-    <title type="main" xml:lang="x-jat">Mahou Sensei Negima!: Introduction Film</title>
+    <title type="main" xml:lang="x-jat">Mahou Sensei Negima! Introduction Film</title>
     <title type="official" xml:lang="ja">魔法先生ネギま! ～introduction Film～</title>
   </anime>
   <anime aid="17270">
@@ -119499,7 +119506,7 @@
     <title type="main" xml:lang="x-zht">Li Shi Zhentan Shiwusuo</title>
     <title type="official" xml:lang="en">Lee`s Detective Agency: A Day in Lungmen</title>
     <title type="official" xml:lang="ja">リー探偵事務所</title>
-    <title type="official" xml:lang="zh-Hans">鯉氏偵探事務所</title>
+    <title type="official" xml:lang="zh-Hant">鯉氏偵探事務所</title>
     <title type="syn" xml:lang="x-jat">Lee Tantei Jimusho</title>
     <title type="syn" xml:lang="x-zht">Arknights: Li Shi Zhentan Shiwusuo</title>
     <title type="syn" xml:lang="zh-Hans">鲤氏侦探事务所</title>
@@ -119703,6 +119710,7 @@
     <title type="official" xml:lang="de">Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs Staffel 2</title>
     <title type="official" xml:lang="en">Trapped in a Dating Sim: The World of Otome Games Is Tough for Mobs 2</title>
     <title type="official" xml:lang="ja">乙女ゲー世界はモブに厳しい世界です2</title>
+    <title type="official" xml:lang="zh-Hant">女性向遊戲世界對路人角色很不友好 第二季</title>
     <title type="short" xml:lang="ja">モブせか2</title>
     <title type="short" xml:lang="x-jat">mobseka s2</title>
     <title type="syn" xml:lang="x-jat">Otome Game Sekai wa Mob ni Kibishii Sekai desu S2</title>
@@ -119905,7 +119913,6 @@
   <anime aid="17824">
     <title type="main" xml:lang="x-jat">Made in Abyss (2026)</title>
     <title type="official" xml:lang="ja">メイドインアビス (2026)</title>
-    <title type="syn" xml:lang="en">Made in Abyss: Awakening Mystery</title>
   </anime>
   <anime aid="17825">
     <title type="main" xml:lang="x-jat">Rokudou no Onna-tachi</title>
@@ -120262,6 +120269,7 @@
     <title type="official" xml:lang="zh-Hans">靠著魔法药水在异世界活下去</title>
     <title type="official" xml:lang="zh-Hant">靠著魔法藥水在異世界活下去</title>
     <title type="short" xml:lang="x-jat">potion</title>
+    <title type="syn" xml:lang="pl">Przeżyję dzięki miksturom!</title>
     <title type="syn" xml:lang="x-jat">Potiondanomi de Ikinobimasu!</title>
   </anime>
   <anime aid="17879">
@@ -121916,6 +121924,7 @@
     <title type="official" xml:lang="en">Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!</title>
     <title type="official" xml:lang="ja">30歳まで童貞だと魔法使いになれるらしい</title>
     <title type="official" xml:lang="ru">Оказывается, можно стать волшебником, если хранить девственность до 30 лет</title>
+    <title type="short" xml:lang="ja">チェリまほ</title>
     <title type="short" xml:lang="x-jat">cherimaho</title>
     <title type="syn" xml:lang="x-jat">30-sai made Doutei dato Mahoutsukai ni Nareru Rashii</title>
     <title type="syn" xml:lang="zh-Hans">到了30岁还是处男，似乎会变成魔法师</title>
@@ -122191,12 +122200,12 @@
   </anime>
   <anime aid="18154">
     <title type="main" xml:lang="x-jat">Rekishi ni Nokoru Akujo ni Naru zo</title>
+    <title type="official" xml:lang="en">I`ll Become a Villainess Who Goes Down in History</title>
     <title type="official" xml:lang="ja">歴史に残る悪女になるぞ</title>
     <title type="official" xml:lang="zh-Hans">成为名垂青史的恶役千金吧</title>
     <title type="official" xml:lang="zh-Hant">成為名留歷史的壞女人吧</title>
     <title type="short" xml:lang="ja">歴悪</title>
     <title type="short" xml:lang="x-jat">Rekiaku</title>
-    <title type="syn" xml:lang="en">I`ll Become a Villainess Who Goes Down in History</title>
     <title type="syn" xml:lang="zh-Hans">成为名留历史的坏女人吧</title>
   </anime>
   <anime aid="18155">
@@ -122507,6 +122516,7 @@
     <title type="official" xml:lang="en">Watari-kun`s ****** Is About to Collapse</title>
     <title type="official" xml:lang="ja">渡くんの××が崩壊寸前</title>
     <title type="official" xml:lang="zh-Hans">渡君的××即将崩坏</title>
+    <title type="official" xml:lang="zh-Hant">渡同學的××瀕臨崩壞</title>
     <title type="syn" xml:lang="x-jat">Watari-kun no xx ga Houkai Sunzen</title>
   </anime>
   <anime aid="18204">
@@ -122539,8 +122549,8 @@
   </anime>
   <anime aid="18207">
     <title type="main" xml:lang="x-jat">Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei Suru (2027)</title>
+    <title type="official" xml:lang="en">The World`s Finest Assassin Gets Reincarnated in Another World as an Aristocrat (2027)</title>
     <title type="official" xml:lang="ja">世界最高の暗殺者, 異世界貴族に転生する (2027)</title>
-    <title type="syn" xml:lang="en">The World`s Finest Assassin Gets Reincarnated in Another World as an Aristocrat (2027)</title>
     <title type="syn" xml:lang="ko">세계 최고의 암살자, 이세계 귀족으로 전생하다 2기</title>
   </anime>
   <anime aid="18208">
@@ -123419,10 +123429,6 @@
     <title type="short" xml:lang="ja">妖はじ</title>
     <title type="syn" xml:lang="x-jat">Yohaji</title>
   </anime>
-  <anime aid="18322">
-    <title type="main" xml:lang="x-jat">Yakin Byoutou Kranke</title>
-    <title type="official" xml:lang="ja">夜勤病棟 Ｋｒａｎｋｅ</title>
-  </anime>
   <anime aid="18323">
     <title type="main" xml:lang="x-jat">Rurouni Kenshin: Meiji Kenkaku Romantan - Kyoto Douran</title>
     <title type="official" xml:lang="en">Rurouni Kenshin: Kyoto Disturbance</title>
@@ -123747,8 +123753,8 @@
   </anime>
   <anime aid="18370">
     <title type="main" xml:lang="x-zht">Aoshi Jiuchong Tian</title>
+    <title type="official" xml:lang="en">Transcending the Nine Heavens</title>
     <title type="official" xml:lang="zh-Hans">傲世九重天</title>
-    <title type="syn" xml:lang="en">Transcending the Nine Heavens</title>
   </anime>
   <anime aid="18372">
     <title type="main" xml:lang="zh-Hant">Monkey King</title>
@@ -124115,12 +124121,6 @@
     <title type="main" xml:lang="x-zht">Shengsi Huifang</title>
     <title type="official" xml:lang="zh-Hans">生死回放</title>
     <title type="syn" xml:lang="en">Death Rewind PlayBack</title>
-  </anime>
-  <anime aid="18430">
-    <title type="main" xml:lang="x-jat">Hellsing: The Dawn</title>
-  </anime>
-  <anime aid="18431">
-    <title type="main" xml:lang="x-jat">Hellsing Ultimate Abridged</title>
   </anime>
   <anime aid="18432">
     <title type="main" xml:lang="x-jat">Hitoribocchi no Isekai Kouryaku</title>
@@ -125060,6 +125060,7 @@
     <title type="official" xml:lang="en">Tales of Wedding Rings Season 2</title>
     <title type="official" xml:lang="ja">結婚指輪物語II</title>
     <title type="official" xml:lang="zh-Hans">婚戒物语 第二季</title>
+    <title type="official" xml:lang="zh-Hant">婚戒物語 第二季</title>
   </anime>
   <anime aid="18560">
     <title type="main" xml:lang="x-jat">Thunderbolt Fantasy: Touri-ken Yuuki Saishuushou</title>
@@ -125371,9 +125372,6 @@
     <title type="official" xml:lang="zh-Hans">刹那之花</title>
     <title type="official" xml:lang="zh-Hant">MOMENTARY LILY 剎那之花</title>
   </anime>
-  <anime aid="18601">
-    <title type="main" xml:lang="en">sisters the last day of summer haruka</title>
-  </anime>
   <anime aid="18602">
     <title type="main" xml:lang="x-jat">Arknights: Rise from Ember</title>
     <title type="official" xml:lang="en">Arknights: Rise from Ember</title>
@@ -125420,6 +125418,7 @@
   <anime aid="18608">
     <title type="main" xml:lang="x-jat">Seiyoku Tsuyotsuyo The Animation</title>
     <title type="official" xml:lang="ja">性欲つよつよ THE ANIMATION</title>
+    <title type="syn" xml:lang="en">Super Strong Sex Drive The Animation</title>
     <title type="syn" xml:lang="ko">성욕 불끈불끈</title>
   </anime>
   <anime aid="18609">
@@ -125519,8 +125518,8 @@
     <title type="syn" xml:lang="x-jat">Bubble de House de OOO The Animation</title>
   </anime>
   <anime aid="18626">
-    <title type="main" xml:lang="x-jat">Free Fire Daybreak</title>
-    <title type="official" xml:lang="ja">Free Fire Daybreak</title>
+    <title type="main" xml:lang="x-jat">Free Fire: Daybreak</title>
+    <title type="official" xml:lang="ja">Free Fire: Daybreak</title>
     <title type="syn" xml:lang="ja">フリーファイアデイブレイク</title>
   </anime>
   <anime aid="18627">
@@ -125878,6 +125877,7 @@
     <title type="official" xml:lang="uk">Сім’я шпигуна (2025)</title>
     <title type="official" xml:lang="zh-Hans">间谍过家家 第三季</title>
     <title type="official" xml:lang="zh-Hant">SPY×FAMILY 間諜家家酒 Season 3</title>
+    <title type="short" xml:lang="en">sxf s3</title>
     <title type="syn" xml:lang="en">Spy x Family Season 3</title>
     <title type="syn" xml:lang="it">Spy x Family Stagione 3</title>
   </anime>
@@ -126141,6 +126141,8 @@
     <title type="main" xml:lang="x-jat">Tsuki ga Michibiku Isekai Douchuu Dai San Maku</title>
     <title type="official" xml:lang="en">Tsukimichi: Moonlit Fantasy Season 3</title>
     <title type="official" xml:lang="ja">月が導く異世界道中 第三幕</title>
+    <title type="syn" xml:lang="en">Moon-led Journey Across Another World Third Act</title>
+    <title type="syn" xml:lang="en">Tsukimichi: Moonlit Fantasy Third Act</title>
   </anime>
   <anime aid="18711">
     <title type="main" xml:lang="x-jat">Itai no itai no tonde ike</title>
@@ -126259,6 +126261,7 @@
     <title type="official" xml:lang="en">Mushoku Tensei III: Jobless Reincarnation</title>
     <title type="official" xml:lang="ja">無職転生III ~異世界行ったら本気だす~</title>
     <title type="official" xml:lang="zh-Hans">无职转生～到了异世界就拿出真本事～ 第三季</title>
+    <title type="official" xml:lang="zh-Hant">無職轉生～到了異世界就拿出真本事～第三季</title>
     <title type="short" xml:lang="x-jat">mushokutensei s3p1</title>
     <title type="syn" xml:lang="x-jat">Mushoku Tensei S3</title>
   </anime>
@@ -126292,6 +126295,7 @@
     <title type="official" xml:lang="pt">Lidar com as Irmãs Mikadono é Canja.</title>
     <title type="official" xml:lang="zh-Hans">帝乃三姐妹原来很好搞定。</title>
     <title type="official" xml:lang="zh-Hant">帝乃三姊妹意外地容易相處。</title>
+    <title type="short" xml:lang="x-unk">MikaShimai</title>
     <title type="syn" xml:lang="x-jat">Mikadono Sanshimai wa Angai, Choroi.</title>
   </anime>
   <anime aid="18732">
@@ -126472,10 +126476,6 @@
     <title type="official" xml:lang="ja">白豚貴族ですが前世の記憶が生えたのでひよこな弟育てます</title>
     <title type="syn" xml:lang="en">SHIROHIYO</title>
   </anime>
-  <anime aid="18762">
-    <title type="main" xml:lang="x-jat">Kengan Ashura (2024)</title>
-    <title type="official" xml:lang="ja">ケンガンアシュラ (20243)</title>
-  </anime>
   <anime aid="18763">
     <title type="main" xml:lang="x-zht">Shaonian Ge Xing: Anhe Zhuan (2024)</title>
     <title type="official" xml:lang="en">Tales Of Dark River (2024)</title>
@@ -126618,6 +126618,7 @@
     <title type="official" xml:lang="th">คุณหนูตัวสำรองมีท่านเคานท์มาคลั่งรัก</title>
     <title type="official" xml:lang="vi">Tiểu Thư Rách Rưới Được Chồng Cũ Của Chị Gái Yêu Thương</title>
     <title type="official" xml:lang="zh-Hans">衣衫褴褛的大小姐受到姐姐前未婚夫的宠爱</title>
+    <title type="official" xml:lang="zh-Hant">破爛千金被姊姊的原婚約者溺愛著</title>
     <title type="syn" xml:lang="x-jat">Zutaboro Reijou wa Ane no Moto Konyakusha ni Dekiai Sareru</title>
     <title type="syn" xml:lang="zh-Hans">破烂千金被姐姐的原婚约者溺爱着</title>
     <title type="syn" xml:lang="zh-Hans">破爛千金被姊姊的原婚約者溺愛著</title>
@@ -126752,11 +126753,10 @@
     <title type="syn" xml:lang="zh-Hans">不会拿捏距离的阿波连同学 第二季</title>
   </anime>
   <anime aid="18799">
-    <title type="main" xml:lang="x-jat">Chiyu Mahou no Machigatta Tsukaikata 2</title>
-    <title type="official" xml:lang="en">The Wrong Way to Use Healing Magic 2</title>
-    <title type="official" xml:lang="ja">治癒魔法の間違った使い方 2</title>
+    <title type="main" xml:lang="x-jat">Chiyu Mahou no Machigatta Tsukaikata Season 2</title>
+    <title type="official" xml:lang="en">The Wrong Way to Use Healing Magic Season 2</title>
+    <title type="official" xml:lang="ja">治癒魔法の間違った使い方 Season2</title>
     <title type="official" xml:lang="ko">치유마법의 잘못된 사용법 2</title>
-    <title type="syn" xml:lang="en">The Wrong Way to Use Healing Magic Season 2</title>
   </anime>
   <anime aid="18800">
     <title type="main" xml:lang="x-jat">Uji ni wa Monogatari ga Aru</title>
@@ -127398,12 +127398,15 @@
     <title type="main" xml:lang="x-jat">Sousou no Frieren (2026)</title>
     <title type="official" xml:lang="de">Frieren: Nach dem Ende der Reise Staffel 2</title>
     <title type="official" xml:lang="en">Frieren: Beyond Journey`s End (2026)</title>
+    <title type="official" xml:lang="fr">Frieren (2026)</title>
     <title type="official" xml:lang="it">Frieren - Oltre la fine del viaggio (2026)</title>
     <title type="official" xml:lang="ja">葬送のフリーレン (2026)</title>
     <title type="official" xml:lang="pt">Frieren e a Jornada para o Além (2026)</title>
     <title type="official" xml:lang="zh-Hans">葬送的芙莉莲 第二季</title>
     <title type="syn" xml:lang="en">Frieren 2</title>
     <title type="syn" xml:lang="en">Frieren: Beyond Journey`s End Season 2</title>
+    <title type="syn" xml:lang="fr">Frieren 2</title>
+    <title type="syn" xml:lang="fr">Frieren Saison 2</title>
     <title type="syn" xml:lang="ru">Фрирен, провожающая в последний путь (2026)</title>
     <title type="syn" xml:lang="x-jat">Sousou no Frieren S2</title>
   </anime>
@@ -127419,6 +127422,7 @@
     <title type="official" xml:lang="en">Wistoria: Wand and Sword Season 2</title>
     <title type="official" xml:lang="ja">杖と剣のウィストリア Season2</title>
     <title type="official" xml:lang="zh-Hans">杖与剑的魔剑谭 第二季</title>
+    <title type="official" xml:lang="zh-Hant">杖與劍的魔劍譚 Season 2</title>
     <title type="short" xml:lang="x-jat">wistoria2</title>
     <title type="syn" xml:lang="en">Wisteria of the Wand and Sword Season 2</title>
     <title type="syn" xml:lang="hi">विस्टोरिया: छड़ी एंड तलवार सीज़न 2</title>
@@ -127429,6 +127433,8 @@
     <title type="main" xml:lang="x-jat">Gekijouban Boku no Kokoro no Yabai Yatsu</title>
     <title type="official" xml:lang="ja">劇場版 僕の心のヤバイやつ</title>
     <title type="official" xml:lang="pt">Os Perigos no Meu Coração: Filme</title>
+    <title type="official" xml:lang="zh-Hans">我心里危险的东西 剧场版</title>
+    <title type="official" xml:lang="zh-Hant">劇場版 我內心的糟糕念頭</title>
     <title type="short" xml:lang="x-jat">bokuyaba movie</title>
     <title type="syn" xml:lang="en">The Dangers in My Heart the Movie</title>
     <title type="syn" xml:lang="x-jat">Boku no Kokoro no Yabai Yatsu Movie</title>
@@ -127527,6 +127533,7 @@
     <title type="official" xml:lang="en">The Elusive Samurai (2026)</title>
     <title type="official" xml:lang="ja">逃げ上手の若君 (2026)</title>
     <title type="official" xml:lang="zh-Hans">擅長逃跑的殿下 第二季</title>
+    <title type="official" xml:lang="zh-Hant">擅長逃跑的殿下 第二季</title>
     <title type="short" xml:lang="x-jat">Nigewaka 2</title>
     <title type="syn" xml:lang="en">The Elusive Samurai Season 2</title>
     <title type="syn" xml:lang="x-jat">Nige Jouzu no Wakagimi S2</title>
@@ -128023,10 +128030,6 @@
     <title type="official" xml:lang="zh-Hans">山海伏魔录</title>
     <title type="syn" xml:lang="en">The Wizard Lord</title>
   </anime>
-  <anime aid="18983">
-    <title type="main" xml:lang="x-zht">Bai She: Fusheng</title>
-    <title type="official" xml:lang="zh-Hans">白蛇：浮生</title>
-  </anime>
   <anime aid="18984">
     <title type="main" xml:lang="x-jat">Sakamoto Days (2025)</title>
     <title type="official" xml:lang="en">Sakamoto Days (2025)</title>
@@ -128193,8 +128196,8 @@
   </anime>
   <anime aid="19009">
     <title type="main" xml:lang="x-zht">Zhen Hun Jie 4</title>
+    <title type="official" xml:lang="en">Rakshasa Street 4</title>
     <title type="official" xml:lang="zh-Hans">镇魂街 第四季</title>
-    <title type="syn" xml:lang="en">Rakshasa Street 4</title>
     <title type="syn" xml:lang="en">Rakshasa Street 4th Season</title>
     <title type="syn" xml:lang="en">Rakshasa Street Ⅳ</title>
     <title type="syn" xml:lang="x-zht">Zhen Hun Jie 4th Season</title>
@@ -128293,9 +128296,6 @@
     <title type="official" xml:lang="en">Gnosia</title>
     <title type="official" xml:lang="ja">GNOSIA</title>
     <title type="syn" xml:lang="ja">グノーシア</title>
-  </anime>
-  <anime aid="19023">
-    <title type="main" xml:lang="en">Himouto! Umaru-chanS</title>
   </anime>
   <anime aid="19024">
     <title type="main" xml:lang="x-jat">Yowayowa Sensei</title>
@@ -128480,15 +128480,16 @@
     <title type="syn" xml:lang="zh-Hans">双胞胎阳奈妃莉</title>
   </anime>
   <anime aid="19052">
-    <title type="main" xml:lang="x-jat">Nozomanu Fushi no Boukensha 2</title>
-    <title type="official" xml:lang="ja">望まぬ不死の冒険者 2</title>
-    <title type="syn" xml:lang="en">The Unwanted Undead Adventurer 2</title>
+    <title type="main" xml:lang="x-jat">Nozomanu Fushi no Boukensha II</title>
+    <title type="official" xml:lang="ja">望まぬ不死の冒険者II</title>
+    <title type="syn" xml:lang="en">The Unwanted Undead Adventurer II</title>
   </anime>
   <anime aid="19053">
     <title type="main" xml:lang="x-jat">Gaikotsu Kishi-sama, Tadaima Isekai e Odekake-chuu II</title>
     <title type="official" xml:lang="en">Skeleton Knight in Another World II</title>
     <title type="official" xml:lang="ja">骸骨騎士様, 只今異世界へお出掛け中II</title>
     <title type="official" xml:lang="ko">해골기사님은 지금 이세계 모험 중 Ⅱ</title>
+    <title type="official" xml:lang="zh-Hant">骸骨騎士大人異世界冒險中 第二季</title>
     <title type="short" xml:lang="ja">骸骨騎士様II</title>
     <title type="short" xml:lang="x-jat">Gaikotsu Kishi-sama II</title>
     <title type="syn" xml:lang="x-jat">Gaikotsu Kishi-sama, Tadaima Isekai e Odekakechuu S2</title>
@@ -128558,6 +128559,7 @@
   </anime>
   <anime aid="19064">
     <title type="main" xml:lang="x-jat">Arcanadea</title>
+    <title type="official" xml:lang="en">Arcanadea</title>
     <title type="official" xml:lang="ja">アルカナディア</title>
   </anime>
   <anime aid="19065">
@@ -128951,7 +128953,11 @@
     <title type="main" xml:lang="x-zht">Huo Feng Liao Yuan 2</title>
     <title type="official" xml:lang="en">The Ravages of Time 2</title>
     <title type="official" xml:lang="zh-Hans">火凤燎原 第二季</title>
+    <title type="syn" xml:lang="en">The Ravages of Time 2nd Season</title>
+    <title type="syn" xml:lang="en">The Ravages of Time Ⅱ</title>
     <title type="syn" xml:lang="x-zht">Huo Feng Liao Yuan 2nd Season</title>
+    <title type="syn" xml:lang="x-zht">Huo Feng Liao Yuan Er</title>
+    <title type="syn" xml:lang="zh-Hans">火凤燎原 贰</title>
   </anime>
   <anime aid="19128">
     <title type="main" xml:lang="x-zht">Tianming Da Zhuzai</title>
@@ -129179,13 +129185,13 @@
   </anime>
   <anime aid="19160">
     <title type="main" xml:lang="x-jat">Himekishi-sama no Himo</title>
+    <title type="official" xml:lang="en">The Kept Man of the Princess Knight</title>
     <title type="official" xml:lang="ja">姫騎士様のヒモ</title>
-    <title type="syn" xml:lang="en">The Kept Man of the Princess Knight</title>
   </anime>
   <anime aid="19161">
-    <title type="main" xml:lang="x-jat">Toaru Kagaku no Railgun 4</title>
-    <title type="official" xml:lang="ja">とある科学の超電磁砲 4</title>
-    <title type="syn" xml:lang="en">A Certain Scientific Railgun 4</title>
+    <title type="main" xml:lang="x-jat">Toaru Kagaku no Railgun F</title>
+    <title type="official" xml:lang="ja">とある科学の超電磁砲F</title>
+    <title type="syn" xml:lang="en">A Certain Scientific Railgun F</title>
   </anime>
   <anime aid="19162">
     <title type="main" xml:lang="x-jat">Ansatsusha de Aru Ore no Status ga Yuusha yori mo Akiraka ni Tsuyoi no Da ga</title>
@@ -129225,6 +129231,7 @@
     <title type="main" xml:lang="x-jat">Ki ni Natteru Hito ga Otoko ja Nakatta</title>
     <title type="official" xml:lang="en">The Guy She Was Interested In Wasn`t a Guy at All</title>
     <title type="official" xml:lang="ja">気になってる人が男じゃなかった</title>
+    <title type="syn" xml:lang="en">Green Yuri</title>
   </anime>
   <anime aid="19168">
     <title type="main" xml:lang="x-jat">Galaxy Apaato Cosmo Hills!</title>
@@ -129305,6 +129312,7 @@
     <title type="official" xml:lang="ja">カイリューとゆうびんやさん</title>
     <title type="syn" xml:lang="en">Dragonite and the Postman</title>
     <title type="syn" xml:lang="en">Kairyu and the Mail Carrier</title>
+    <title type="syn" xml:lang="en">Pokémon: Dragonite and the Special Delivery</title>
   </anime>
   <anime aid="19183">
     <title type="main" xml:lang="x-jat">Mumei no Jinsei</title>
@@ -129614,10 +129622,10 @@
   </anime>
   <anime aid="19238">
     <title type="main" xml:lang="x-jat">Kuroiwa Medaka ni Watashi no Kawaii ga Tsuujinai Season 2</title>
+    <title type="official" xml:lang="en">Medaka Kuroiwa Is Impervious to My Charms Season 2</title>
     <title type="official" xml:lang="ja">黒岩メダカに私の可愛いが通じない Season2</title>
     <title type="official" xml:lang="zh-Hans">我的可爱对黑岩目高不管用 第二季</title>
     <title type="official" xml:lang="zh-Hant">黑岩目高不把我的可愛放在眼裡 第二季</title>
-    <title type="syn" xml:lang="en">Medaka Kuroiwa Is Impervious to My Charms Season 2</title>
   </anime>
   <anime aid="19239">
     <title type="main" xml:lang="x-jat">Future Kid Takara</title>
@@ -129826,6 +129834,7 @@
     <title type="official" xml:lang="en">Agents of the Four Seasons: Dance of Spring</title>
     <title type="official" xml:lang="ja">春夏秋冬代行者 春の舞</title>
     <title type="official" xml:lang="zh-Hans">春夏秋冬代行者 春之舞</title>
+    <title type="official" xml:lang="zh-Hant">春夏秋冬代行者 春之舞</title>
     <title type="short" xml:lang="x-jat">4seasons</title>
     <title type="syn" xml:lang="x-jat">Shunkashuutou Daikousha - Haru no Mai</title>
   </anime>
@@ -129839,8 +129848,8 @@
   </anime>
   <anime aid="19286">
     <title type="main" xml:lang="x-jat">Tenkaichi: Nihon Saikyou Bugeisha Ketteisen</title>
+    <title type="official" xml:lang="en">Tenkaichi: The Greatest Warrior Under the Rising Sun</title>
     <title type="official" xml:lang="ja">テンカイチ 日本最強武芸者決定戦</title>
-    <title type="syn" xml:lang="en">Tenkaichi: The Greatest Warrior Under the Rising Sun</title>
   </anime>
   <anime aid="19287">
     <title type="main" xml:lang="x-jat">Steel Ball Run: JoJo no Kimyou na Bouken</title>
@@ -130340,7 +130349,8 @@
     <title type="syn" xml:lang="x-jat">Let`s Play: Quest-darake no My Life</title>
   </anime>
   <anime aid="19370">
-    <title type="main" xml:lang="x-zht">Huangshen Lu Zhi Linglong Shan</title>
+    <title type="main" xml:lang="x-zht">Huang Shen Lu Zhi Linglong Shan</title>
+    <title type="official" xml:lang="en">The Ruins of Kunlun Linglong</title>
     <title type="official" xml:lang="zh-Hans">荒神录之玲珑山</title>
   </anime>
   <anime aid="19371">
@@ -130776,14 +130786,17 @@
     <title type="main" xml:lang="x-jat">Kusuriya no Hitorigoto (2026)</title>
     <title type="official" xml:lang="en">The Apothecary Diaries (2026)</title>
     <title type="official" xml:lang="es">Los diarios de la boticaria Temporada 3</title>
+    <title type="official" xml:lang="fr">Les Carnets de l`Apothicaire (2026)</title>
     <title type="official" xml:lang="ja">薬屋のひとりごと (2026)</title>
     <title type="official" xml:lang="pt">Diários de uma Apotecária (2026)</title>
     <title type="official" xml:lang="zh-Hans">药屋少女的呢喃 第三季</title>
     <title type="syn" xml:lang="en">Apothecary Diaries S3</title>
     <title type="syn" xml:lang="en">Apothecary Diaries Season 3</title>
+    <title type="syn" xml:lang="fr">Les Carnets de l`Apothicaire Saison 3</title>
     <title type="syn" xml:lang="pt">Diários de uma Apotecária S3</title>
     <title type="syn" xml:lang="pt-BR">Diários de uma Apotecária (2026)</title>
     <title type="syn" xml:lang="pt-BR">Diários de uma Apotecária S3</title>
+    <title type="syn" xml:lang="x-unk">Maomao3</title>
   </anime>
   <anime aid="19445">
     <title type="main" xml:lang="x-jat">Cyberpunk: Edgerunners II</title>
@@ -130943,6 +130956,7 @@
     <title type="main" xml:lang="x-jat">Grow Up Show: Himawari no Circus-dan</title>
     <title type="official" xml:lang="en">Grow Up Show: Sunflower Circus</title>
     <title type="official" xml:lang="ja">グロウアップショウ ~ひまわりのサーカス団~</title>
+    <title type="official" xml:lang="zh-Hant">Grow Up Show ～向日葵馬戲團～</title>
     <title type="syn" xml:lang="x-jat">Grow Up Show - Himawari no Circus-dan</title>
   </anime>
   <anime aid="19475">
@@ -131089,9 +131103,6 @@
     <title type="official" xml:lang="en">The New Chronicles of Extraordinary Beings: Preface</title>
     <title type="official" xml:lang="zh-Hans">新·异常生物见闻录：序</title>
     <title type="syn" xml:lang="en">Alien Collections</title>
-  </anime>
-  <anime aid="19495">
-    <title type="main" xml:lang="en">Legends of the Three Realms</title>
   </anime>
   <anime aid="19496">
     <title type="main" xml:lang="x-zht">Shuangsheng Wu Hun</title>
@@ -131253,8 +131264,8 @@
   </anime>
   <anime aid="19521">
     <title type="main" xml:lang="x-jat">Kaketa Tsuki no Mercedes: Kyuuketsuki no Kizoku ni Tensei Shitakedo Suterare Sounanode Dungeon o Seiha Suru</title>
+    <title type="official" xml:lang="en">Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat</title>
     <title type="official" xml:lang="ja">欠けた月のメルセデス ~吸血鬼の貴族に転生したけど捨てられそうなのでダンジョンを制覇する~</title>
-    <title type="syn" xml:lang="en">Mercedes and the Waning Moon: The Dungeoneering Feats of a Discarded Vampire Aristocrat</title>
   </anime>
   <anime aid="19522">
     <title type="main" xml:lang="x-jat">Paris ni Saku Etoile</title>
@@ -131333,6 +131344,7 @@
     <title type="main" xml:lang="x-jat">Lv999 no Murabito</title>
     <title type="official" xml:lang="en">The Villager of Level 999</title>
     <title type="official" xml:lang="ja">LV999の村人</title>
+    <title type="official" xml:lang="zh-Hant">LV999的村民</title>
   </anime>
   <anime aid="19535">
     <title type="main" xml:lang="x-jat">Licca-chan to Mahou no Kuni</title>
@@ -131424,6 +131436,7 @@
   <anime aid="19551">
     <title type="main" xml:lang="x-jat">Meitantei Conan: Highway no Datenshi</title>
     <title type="official" xml:lang="ja">名探偵コナン ハイウェイの堕天使</title>
+    <title type="official" xml:lang="zh-Hant">名偵探柯南：高速公路的墮天使</title>
     <title type="syn" xml:lang="en">Detective Conan: Fallen Angel of the Highway</title>
   </anime>
   <anime aid="19552">
@@ -131431,8 +131444,9 @@
     <title type="official" xml:lang="ko">느린 장마</title>
   </anime>
   <anime aid="19553">
-    <title type="main" xml:lang="x-kot">Ityeojin Hwangnyeoneun Pyeonghwaropge Salgo Sipeo (The forgotten Princess just wants Peace)</title>
-    <title type="official" xml:lang="ja">잊혀진 황녀는 평화롭게 살고 싶어</title>
+    <title type="main" xml:lang="x-kot">Ityeojin Hwangnyeoneun Pyeonghwaropge Salgo Sipeo</title>
+    <title type="official" xml:lang="ko">잊혀진 황녀는 평화롭게 살고 싶어</title>
+    <title type="syn" xml:lang="en">The Forgotten Princess Wants to Live Peacefully</title>
   </anime>
   <anime aid="19554">
     <title type="main" xml:lang="x-jat">Niku ni Matsuwaru Nichijou no Hanashi</title>
@@ -131507,6 +131521,7 @@
     <title type="main" xml:lang="x-jat">Bang Dream! Yumemita</title>
     <title type="official" xml:lang="en">Bang Dream! Yumemita</title>
     <title type="official" xml:lang="ja">BanG Dream! ゆめ∞みた</title>
+    <title type="official" xml:lang="zh-Hant">BanG Dream！YUME∞MITA</title>
     <title type="syn" xml:lang="ja">バンドリ! ゆめ∞みた</title>
   </anime>
   <anime aid="19567">
@@ -131551,8 +131566,8 @@
   </anime>
   <anime aid="19574">
     <title type="main" xml:lang="x-jat">Kaze o Tsugu Mono</title>
+    <title type="official" xml:lang="en">Inherit the Winds</title>
     <title type="official" xml:lang="ja">風を継ぐもの</title>
-    <title type="syn" xml:lang="en">Inherit the Winds</title>
   </anime>
   <anime aid="19575">
     <title type="main" xml:lang="x-jat">Mesu o Karu Mura</title>
@@ -131590,6 +131605,7 @@
     <title type="main" xml:lang="x-jat">Clevatess II: Majuu no Ou to Itsuwari no Yuusha Denshou</title>
     <title type="official" xml:lang="en">Clevatess II</title>
     <title type="official" xml:lang="ja">クレバテスII-魔獣の王と偽りの勇者伝承-</title>
+    <title type="official" xml:lang="zh-Hant">Clevatess Ⅱ－魔獸之王與虛假的勇者傳承－</title>
     <title type="syn" xml:lang="en">Clevatess S2</title>
     <title type="syn" xml:lang="en">Clevatess Season 2</title>
   </anime>
@@ -131717,6 +131733,7 @@
     <title type="main" xml:lang="x-jat">Grand Blue Season 3</title>
     <title type="official" xml:lang="en">Grand Blue Dreaming Season 3</title>
     <title type="official" xml:lang="ja">ぐらんぶる Season 3</title>
+    <title type="official" xml:lang="zh-Hant">GRAND BLUE 碧藍之海 3</title>
     <title type="syn" xml:lang="x-jat">Grand Blue S3</title>
   </anime>
   <anime aid="19601">
@@ -131851,8 +131868,8 @@
   </anime>
   <anime aid="19627">
     <title type="main" xml:lang="x-jat">Matsurika Kanri Den</title>
+    <title type="official" xml:lang="en">Tales of Matsurika: The Girl Who Never Forgets</title>
     <title type="official" xml:lang="ja">茉莉花官吏伝</title>
-    <title type="syn" xml:lang="en">The Tale of the Scholar-Official Matsurika</title>
   </anime>
   <anime aid="19628">
     <title type="main" xml:lang="x-jat">Otaku ni Yasashii Gal wa Inai!?</title>
@@ -131877,11 +131894,10 @@
     <title type="syn" xml:lang="en">Kindergarten Wars</title>
   </anime>
   <anime aid="19632">
-    <title type="main" xml:lang="x-jat">Tetsuryo! Meet with Tetsudou Musume</title>
+    <title type="main" xml:lang="x-jat">Tetsuryou! Meet with Tetsudou Musume</title>
     <title type="official" xml:lang="ja">てつりょー! meet with 鉄道むすめ</title>
     <title type="official" xml:lang="zh-Hans">铁旅！meet with 铁道少女</title>
     <title type="official" xml:lang="zh-Hant">鐵旅！meet with 鐵道少女</title>
-    <title type="syn" xml:lang="x-jat">Tetsuryou! Meet with Tetsudou Musume</title>
   </anime>
   <anime aid="19633">
     <title type="main" xml:lang="x-jat">Potion, Wagami o Tasukeru</title>
@@ -131939,6 +131955,7 @@
     <title type="main" xml:lang="x-jat">Oshikake! Bakunyuu Gal Harem Seikatsu</title>
     <title type="official" xml:lang="ja">おしかけ! 爆乳ギャルハーレム性活</title>
     <title type="syn" xml:lang="en">Gyaru Harem Invasion</title>
+    <title type="syn" xml:lang="ja">おしかけ！爆乳ギャルハーレム性活</title>
     <title type="syn" xml:lang="ko">우르르르! 폭유 갸루 하렘 성생활</title>
   </anime>
   <anime aid="19644">
@@ -132032,13 +132049,14 @@
   </anime>
   <anime aid="19661">
     <title type="main" xml:lang="x-jat">Isshiki-san wa Koi o Shiritai.</title>
+    <title type="official" xml:lang="en">Isshiki-san Wants to Know Love</title>
     <title type="official" xml:lang="ja">一式さんは恋を知りたい.</title>
-    <title type="syn" xml:lang="en">Isshiki-san Wants to Know About Love</title>
   </anime>
   <anime aid="19663">
     <title type="main" xml:lang="x-jat">Kimi no Koto ga Dai Dai Dai Dai Daisuki na Hyakunin no Kanojo (2026)</title>
     <title type="official" xml:lang="en">The 100 Girlfriends Who Really, Really, Really, Really, Really Love You (2026)</title>
     <title type="official" xml:lang="ja">君のことが大大大大大好きな100人の彼女 (2026)</title>
+    <title type="official" xml:lang="zh-Hant">超超超超超喜歡你的100個女朋友 第三季</title>
     <title type="short" xml:lang="x-jat">hyakkano 3</title>
     <title type="syn" xml:lang="en">100 Girlfriends Season 3</title>
     <title type="syn" xml:lang="en">The 100 Girlfriends Who Really, Really, Really, Really, Really Love You Season 3</title>
@@ -132077,6 +132095,12 @@
   </anime>
   <anime aid="19670">
     <title type="main" xml:lang="x-jat">Gekijouban Kusuriya no Hitorigoto: Bouhi no Hihou</title>
+    <title type="official" xml:lang="de">Die Tagebücher der Apothekerin: Der Schatz einer verstorbenen Dame</title>
+    <title type="official" xml:lang="en">The Apothecary Diaries: The Late Lady`s Treasure</title>
+    <title type="official" xml:lang="es">Los diarios de la boticaria: El tesoro de la difunta dama</title>
+    <title type="official" xml:lang="es-419">Los diarios de la boticaria: El tesoro de la dama fallecida</title>
+    <title type="official" xml:lang="fr">Les Carnets de l`apothicaire : Le Trésor de la dame disparue</title>
+    <title type="official" xml:lang="it">Il monologo della Speziale: Il tesoro della dama scomparsa</title>
     <title type="official" xml:lang="ja">劇場版 薬屋のひとりごと 亡妃の秘宝</title>
     <title type="official" xml:lang="pt">Diários de uma Apotecária: O Filme - O Tesouro da Imperatriz Falecida</title>
     <title type="syn" xml:lang="en">The Apothecary Diaries the Movie: The Deceased Empress` Treasure</title>
@@ -132086,6 +132110,7 @@
     <title type="official" xml:lang="en">The Apothecary Diaries (2027)</title>
     <title type="official" xml:lang="ja">薬屋のひとりごと (2027)</title>
     <title type="official" xml:lang="pt">Diários de uma Apotecária (2027)</title>
+    <title type="syn" xml:lang="en">Apothecary Diaries S4</title>
     <title type="syn" xml:lang="x-unk">Diários de uma Apotecária S4</title>
   </anime>
   <anime aid="19672">
@@ -132385,8 +132410,8 @@
   </anime>
   <anime aid="19726">
     <title type="main" xml:lang="x-jat">Majutsu o Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru</title>
+    <title type="official" xml:lang="en">The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend</title>
     <title type="official" xml:lang="ja">魔術を極めて旅に出た転生エルフ, 持て余した寿命で生ける伝説となる</title>
-    <title type="syn" xml:lang="en">The Reincarnated Elf Left on a Journey to Master His Magic and With His Extra Lifespan Became a Living Legend</title>
   </anime>
   <anime aid="19727">
     <title type="card" xml:lang="en">The Monkey King: Uproar in Heaven 3D</title>
@@ -132429,12 +132454,12 @@
   </anime>
   <anime aid="19731">
     <title type="main" xml:lang="x-jat">Kakunaru Ue wa</title>
+    <title type="official" xml:lang="en">Now That We Draw</title>
     <title type="official" xml:lang="ja">描くなるうえは</title>
-    <title type="syn" xml:lang="en">Now That We Draw</title>
   </anime>
   <anime aid="19733">
-    <title type="main" xml:lang="en">BanG Dream! It`s MyGO!!!!! Movie</title>
-    <title type="official" xml:lang="ja">劇場版 バンドリ！It`s MyGO!!!!!</title>
+    <title type="main" xml:lang="x-jat">Gekijouban Bang Dream! It`s MyGo!!!!!</title>
+    <title type="official" xml:lang="ja">劇場版 BanG Dream! It`s MyGO!!!!!</title>
   </anime>
   <anime aid="19734">
     <title type="main" xml:lang="x-zht">Jiu Yang Wushen</title>
@@ -132506,8 +132531,8 @@
     <title type="official" xml:lang="ja">カリスマ</title>
   </anime>
   <anime aid="19748">
-    <title type="main" xml:lang="x-jat">Everyday Host (Zokuhen)</title>
-    <title type="official" xml:lang="ja">えぶりでいホスト (続編)</title>
+    <title type="main" xml:lang="x-jat">Everyday Host (2027)</title>
+    <title type="official" xml:lang="ja">えぶりでいホスト (2027)</title>
   </anime>
   <anime aid="19749">
     <title type="main" xml:lang="x-jat">Eiga Himitsu no AiPri: Mankai Buzzlume Live</title>
@@ -132606,6 +132631,7 @@
     <title type="official" xml:lang="en">Dara-san of the Reiwa Era</title>
     <title type="official" xml:lang="ja">令和のダラさん</title>
     <title type="official" xml:lang="zh-Hans">令和妖神斑小姐</title>
+    <title type="official" xml:lang="zh-Hant">令和妖神斑小姐</title>
   </anime>
   <anime aid="19765">
     <title type="main" xml:lang="x-jat">Psyren</title>
@@ -132683,9 +132709,9 @@
     <title type="syn" xml:lang="en">Chainsaw Man: Assassins Arc</title>
   </anime>
   <anime aid="19779">
-    <title type="main" xml:lang="x-jat">Gachiakuta 2</title>
-    <title type="official" xml:lang="en">Gachiakuta 2</title>
-    <title type="official" xml:lang="ja">ガチアクタ 2</title>
+    <title type="main" xml:lang="x-jat">Gachiakuta (2027)</title>
+    <title type="official" xml:lang="en">Gachiakuta (2027)</title>
+    <title type="official" xml:lang="ja">ガチアクタ (2027)</title>
   </anime>
   <anime aid="19780">
     <title type="main" xml:lang="x-jat">Cardfight!! Vanguard: Divinez Genma Seisen Hen</title>
@@ -132750,8 +132776,8 @@
   </anime>
   <anime aid="19791">
     <title type="main" xml:lang="x-jat">Jirai Nandesuka? Chihara-san</title>
+    <title type="official" xml:lang="en">Are You a Jirai Girl, Chihara-san?</title>
     <title type="official" xml:lang="ja">地雷なんですか? 地原さん</title>
-    <title type="syn" xml:lang="en">Are You a Jirai Girl, Chihara-san?</title>
   </anime>
   <anime aid="19792">
     <title type="main" xml:lang="x-jat">Gekijouban Gochuumon wa Usagi Desuka? We Are Family!</title>
@@ -132759,9 +132785,9 @@
     <title type="syn" xml:lang="en">Is the Order a Rabbit? The Movie: We Are Family!</title>
   </anime>
   <anime aid="19793">
-    <title type="main" xml:lang="x-jat">Undead Unluck 2</title>
-    <title type="official" xml:lang="ja">アンデッドアンラック 2</title>
-    <title type="syn" xml:lang="en">Undead Unluck 2</title>
+    <title type="main" xml:lang="x-jat">Undead Unluck (2028)</title>
+    <title type="official" xml:lang="ja">アンデッドアンラック (2028)</title>
+    <title type="syn" xml:lang="en">Undead Unluck (2028)</title>
   </anime>
   <anime aid="19794">
     <title type="main" xml:lang="x-zht">Jian Lai 2</title>
@@ -132802,9 +132828,9 @@
   </anime>
   <anime aid="19799">
     <title type="main" xml:lang="x-jat">One Punch Man (2027)</title>
+    <title type="official" xml:lang="en">One Punch Man (2027)</title>
     <title type="official" xml:lang="ja">ONE PUNCH MAN (2027)</title>
     <title type="short" xml:lang="x-jat">opm s3p2</title>
-    <title type="syn" xml:lang="en">One Punch Man (2027)</title>
     <title type="syn" xml:lang="ja">ワンパンマン (2027)</title>
     <title type="syn" xml:lang="x-jat">One Punch Man Season 3 Part 2</title>
   </anime>
@@ -132851,8 +132877,8 @@
   </anime>
   <anime aid="19810">
     <title type="main" xml:lang="x-jat">Boukensha License o Hakudatsu Sareta Ossan Dakedo, Manamusume ga Dekita node Nonbiri Jinsei o Ouka Suru</title>
+    <title type="official" xml:lang="en">I Lost My Adventurer`s License, but It`s Fine Because I Have an Adorable Daughter Now</title>
     <title type="official" xml:lang="ja">冒険者ライセンスを剥奪されたおっさんだけど, 愛娘ができたのでのんびり人生を謳歌する</title>
-    <title type="syn" xml:lang="en">I Lost My Adventurer`s License, but It`s Fine Because I Have an Adorable Daughter Now</title>
   </anime>
   <anime aid="19811">
     <title type="main" xml:lang="x-jat">Isshun de Chiryou Shiteita no ni Yakutatazu to Tsuihou Sareta Tensai Chiyushi, Yami Healer to Shite Tanoshiku Ikiru 2</title>
@@ -132901,7 +132927,6 @@
     <title type="official" xml:lang="ja">信者ゼロの女神サマと始める異世界攻略</title>
     <title type="official" xml:lang="zh-Hans">和没有信徒的女神大人一起攻略异世界</title>
     <title type="official" xml:lang="zh-Hant">和沒有信徒的女神大人一起攻略異世界</title>
-    <title type="syn" xml:lang="ja">Shinja Zero</title>
   </anime>
   <anime aid="19823">
     <title type="main" xml:lang="x-jat">Hotaru no Yomeiri</title>
@@ -132987,8 +133012,8 @@
   </anime>
   <anime aid="19839">
     <title type="main" xml:lang="x-jat">Doukyo Shite Iru Kensei no Onna Shishou ga Kawaisugite Mainichi Shiawase Desu</title>
+    <title type="official" xml:lang="en">My Sword Saint Master Is Too Cute to Live With!</title>
     <title type="official" xml:lang="ja">同居している剣聖の女師匠が可愛すぎて毎日幸せです</title>
-    <title type="syn" xml:lang="en">My Sword Saint Master Is Too Cute to Live With!</title>
   </anime>
   <anime aid="19840">
     <title type="main" xml:lang="x-zht">Yi Ren Zhixia: Xiu Tie Chong Xian</title>
@@ -133029,9 +133054,11 @@
     <title type="official" xml:lang="zh-Hant">FX戰士久留美</title>
   </anime>
   <anime aid="19849">
-    <title type="main" xml:lang="x-jat">World Is Dancing</title>
+    <title type="main" xml:lang="x-jat">The World Is Dancing</title>
     <title type="official" xml:lang="en">The World Is Dancing</title>
-    <title type="official" xml:lang="ja">ワールド イズ ダンシング</title>
+    <title type="official" xml:lang="ja">THE WORLD IS DANCING</title>
+    <title type="official" xml:lang="zh-Hant">THE WORLD IS DANCING 世界在起舞</title>
+    <title type="syn" xml:lang="ja">ワールド イズ ダンシング</title>
   </anime>
   <anime aid="19850">
     <title type="main" xml:lang="x-jat">Onegai AiPri</title>
@@ -133199,8 +133226,8 @@
   </anime>
   <anime aid="19878">
     <title type="main" xml:lang="x-jat">Mairimashita! Iruma-kun: If Episode of Mafia</title>
+    <title type="official" xml:lang="en">Welcome to Demon School! Iruma-kun: IruMafia Edition</title>
     <title type="official" xml:lang="ja">魔入りました! 入間くん if Episode of 魔フィア</title>
-    <title type="syn" xml:lang="en">Welcome to Demon School! Iruma-kun: IruMafia Edition</title>
   </anime>
   <anime aid="19879">
     <title type="main" xml:lang="x-jat">Ingoku Danchi</title>
@@ -133213,8 +133240,8 @@
   </anime>
   <anime aid="19880">
     <title type="main" xml:lang="x-jat">Yuukyuu no Gusha Asley no, Kenja no Susume</title>
+    <title type="official" xml:lang="en">The Eternal Fool`s Words of Wisdom: A Pawsitively Fantastic Adventure</title>
     <title type="official" xml:lang="ja">悠久の愚者アズリーの, 賢者のすゝめ</title>
-    <title type="syn" xml:lang="en">The Eternal Fool`s Words of Wisdom</title>
   </anime>
   <anime aid="19881">
     <title type="main" xml:lang="x-jat">Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life o Ouka Suru. Ore wa Buki dake Janaku, Arayuru Mono ni "Kyouka Point" o Fuyo Dekirushi, Ore no Ishi de Itsu demo Kouka o Kaijo Dekiru Kedo, Nokotta Hitotachi Daijoubu?</title>
@@ -133295,9 +133322,9 @@
     <title type="syn" xml:lang="en">The Great Ruler 3D 2nd Season</title>
     <title type="syn" xml:lang="en">The Great Ruler S2</title>
     <title type="syn" xml:lang="x-zht">Da Zhuzai: Nian Fan 2</title>
-    <title type="syn" xml:lang="x-zht">大主宰 年番2</title>
-    <title type="syn" xml:lang="x-zht">大主宰2</title>
+    <title type="syn" xml:lang="zh-Hans">大主宰 年番2</title>
     <title type="syn" xml:lang="zh-Hans">大主宰 第二季</title>
+    <title type="syn" xml:lang="zh-Hans">大主宰2</title>
   </anime>
   <anime aid="19894">
     <title type="main" xml:lang="x-jat">Sora wa Akai Kawa no Hotori</title>
@@ -133314,6 +133341,7 @@
     <title type="main" xml:lang="x-jat">Rakudai Kenja no Gakuin Musou: Nidome no Tensei, S Rank Cheat Majutsushi Bouken Roku</title>
     <title type="official" xml:lang="en">From Overshadowed to Overpowered: Second Reincarnation of a Talentless Sage</title>
     <title type="official" xml:lang="ja">落第賢者の学院無双 ~二度目の転生, Sランクチート魔術師冒険録~</title>
+    <title type="official" xml:lang="zh-Hant">落第賢者的學院無雙～第二次轉生的 S 級開外掛魔術師冒險錄～</title>
     <title type="syn" xml:lang="pl">Z cienia do potęgi: Drugie odrodzenie Bezużytecznego Mędrca</title>
   </anime>
   <anime aid="19897">
@@ -133487,6 +133515,7 @@
   </anime>
   <anime aid="19928">
     <title type="main" xml:lang="x-jat">Bless</title>
+    <title type="official" xml:lang="en">Bless</title>
     <title type="official" xml:lang="ja">ブレス</title>
   </anime>
   <anime aid="19929">
@@ -133546,10 +133575,10 @@
   </anime>
   <anime aid="19943">
     <title type="main" xml:lang="x-jat">Game Sekai Tensei "Dankatsu": Gamer wa "Dungeon Shuukatsu no Susume" o "Hajime kara" Play Suru</title>
+    <title type="official" xml:lang="en">Reincarnated in a World of Roleplaying Game Dan-Katsu: A Gamer Starts a New Game of "Advices to Progress Through the Dungeons"</title>
     <title type="official" xml:lang="ja">ゲーム世界転生〈ダン活〉~ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする~</title>
     <title type="short" xml:lang="ja">ダン活</title>
     <title type="short" xml:lang="x-jat">dankatsu</title>
-    <title type="syn" xml:lang="en">Reincarnation in the Game World Dan-Katsu: Game Addict Plays "Encouragement for Job Hunting in Dungeons" From a "New Game"</title>
   </anime>
   <anime aid="19944">
     <title type="main" xml:lang="x-jat">Junket Bank</title>
@@ -133578,10 +133607,10 @@
   </anime>
   <anime aid="19948">
     <title type="main" xml:lang="x-jat">Isekai Tensei Soudouki</title>
+    <title type="official" xml:lang="en">Multi-mind Mayhem</title>
     <title type="official" xml:lang="ja">異世界転生騒動記</title>
     <title type="short" xml:lang="ja">騒動記</title>
     <title type="short" xml:lang="x-jat">soudouki</title>
-    <title type="syn" xml:lang="en">Multi-mind Mayhem</title>
   </anime>
   <anime aid="19949">
     <title type="main" xml:lang="x-jat">Ore to Yuu-nii!</title>
@@ -133626,6 +133655,7 @@
     <title type="short" xml:lang="x-jat">Isekaigohantabi</title>
   </anime>
   <anime aid="19955">
+    <title type="kana" xml:lang="ja">しおたいおうのさとうさんがおれにだけあまい</title>
     <title type="main" xml:lang="x-jat">Shiotaiou no Satou-san ga Ore ni dake Amai</title>
     <title type="official" xml:lang="en">The Cold Sato-san Is Only Sweet to Me</title>
     <title type="official" xml:lang="ja">塩対応の佐藤さんが俺にだけ甘い</title>
@@ -133757,13 +133787,13 @@
   </anime>
   <anime aid="19980">
     <title type="main" xml:lang="x-jat">Isekai de Cheat Skill o Te ni Shita Ore wa, Genjitsu Sekai o mo Musou Suru: Level Up wa Jinsei o Kaeta 2nd Season</title>
+    <title type="official" xml:lang="en">I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season</title>
     <title type="official" xml:lang="ja">異世界でチート能力を手にした俺は, 現実世界をも無双する~レベルアップは人生を変えた~ 2nd Season</title>
-    <title type="syn" xml:lang="en">I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season</title>
   </anime>
   <anime aid="19981">
     <title type="main" xml:lang="x-jat">Odebu Akujo ni Tensei Shitara, Nazeka Last Boss Ouji-sama ni Shuuchaku Sarete Imasu</title>
+    <title type="official" xml:lang="en">The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me</title>
     <title type="official" xml:lang="ja">おデブ悪女に転生したら, なぜかラスボス王子様に執着されています</title>
-    <title type="syn" xml:lang="en">The Final-Boss Prince Is Somehow Obsessed with the Chubby Villainess: Reincarnated Me</title>
   </anime>
   <anime aid="19982">
     <title type="main" xml:lang="x-jat">Koko</title>
@@ -133953,8 +133983,8 @@
   </anime>
   <anime aid="20020">
     <title type="main" xml:lang="x-jat">Arafoo Kenja no Isekai Seikatsu Nikki</title>
+    <title type="official" xml:lang="en">The Diary of a Middle-Aged Sage`s Carefree Life in Another World</title>
     <title type="official" xml:lang="ja">アラフォー賢者の異世界生活日記</title>
-    <title type="syn" xml:lang="en">The Diary of a Middle-Aged Sage`s Carefree Life in Another World</title>
     <title type="syn" xml:lang="x-unk">Around 40 Kenja no Isekai Seikatsu Nikki</title>
   </anime>
   <anime aid="20022">
@@ -134147,8 +134177,8 @@
   </anime>
   <anime aid="20056">
     <title type="main" xml:lang="x-jat">Shounen to Gundam</title>
+    <title type="official" xml:lang="en">A Boy with Gundam</title>
     <title type="official" xml:lang="ja">少年とガンダム</title>
-    <title type="syn" xml:lang="en">A Boy with Gundam</title>
   </anime>
   <anime aid="20057">
     <title type="main" xml:lang="x-zht">LaLaLa!!! Demacia 4 Chao Shen Xueyuan</title>
@@ -134339,7 +134369,7 @@
     <title type="official" xml:lang="ja">Big Boss</title>
   </anime>
   <anime aid="20094">
-    <title type="main" xml:lang="x-jat">Nageki no aisukyandii</title>
+    <title type="main" xml:lang="x-jat">Nageki no Ice Candy</title>
     <title type="official" xml:lang="ja">嘆きのアイスキャンディー</title>
   </anime>
   <anime aid="20095">
@@ -134517,8 +134547,8 @@
   </anime>
   <anime aid="20126">
     <title type="main" xml:lang="x-jat">Sudachi no Maou-jou</title>
+    <title type="official" xml:lang="en">The Fledgling Demon Lord`s Starter Shop</title>
     <title type="official" xml:lang="ja">すだちの魔王城</title>
-    <title type="syn" xml:lang="en">The Fledgling Demon Lord`s Starter Shop</title>
   </anime>
   <anime aid="20127">
     <title type="main" xml:lang="x-jat">Nabe ni Tama o Ukenagara</title>
@@ -134646,12 +134676,13 @@
   </anime>
   <anime aid="20150">
     <title type="main" xml:lang="x-jat">Marriage Toxin (2027)</title>
+    <title type="official" xml:lang="en">Marriage Toxin (2027)</title>
     <title type="official" xml:lang="ja">マリッジトキシン (2027)</title>
-    <title type="syn" xml:lang="en">Marriage Toxin (2027)</title>
   </anime>
   <anime aid="20151">
     <title type="main" xml:lang="x-zht">Bai Ri Cheng Wang</title>
     <title type="official" xml:lang="en">Crowned in a Hundred Days</title>
+    <title type="official" xml:lang="ja">俺が100日で王になる</title>
     <title type="official" xml:lang="zh-Hans">百日成王</title>
   </anime>
   <anime aid="20152">
@@ -134857,8 +134888,8 @@
   </anime>
   <anime aid="20193">
     <title type="main" xml:lang="x-jat">Kizuguchi to Houtai</title>
+    <title type="official" xml:lang="en">Wound &amp; Bandage</title>
     <title type="official" xml:lang="ja">傷口と包帯</title>
-    <title type="syn" xml:lang="en">Wound &amp; Bandage</title>
   </anime>
   <anime aid="20194">
     <title type="main" xml:lang="x-jat">Noa-senpai wa Tomodachi.</title>
@@ -134944,9 +134975,9 @@
   </anime>
   <anime aid="20209">
     <title type="main" xml:lang="x-jat">Shin no Seijo de Aru Watashi wa Tsuihou Saremashita. Dakara Kono Kuni wa Mou Owari Desu</title>
+    <title type="official" xml:lang="en">Because I, the True Saint, was Banished, that Country Is Done For!</title>
     <title type="official" xml:lang="ja">真の聖女である私は追放されました. だからこの国はもう終わりです</title>
     <title type="short" xml:lang="x-jat">shinnoseijo</title>
-    <title type="syn" xml:lang="en">Because I, the True Saint, was Banished, that Country Is Done For!</title>
   </anime>
   <anime aid="20210">
     <title type="main" xml:lang="x-jat">Kidou Senshi Gundam RG: Alex-Zero</title>
@@ -135093,8 +135124,9 @@
     <title type="official" xml:lang="en">Break Ups</title>
   </anime>
   <anime aid="20237">
-    <title type="main" xml:lang="x-jat">Digimon (2027)</title>
-    <title type="official" xml:lang="ja">デジモン (2027)</title>
+    <title type="main" xml:lang="x-jat">Digimon Ao no Akashi</title>
+    <title type="official" xml:lang="en">Digimon Crest Azul</title>
+    <title type="official" xml:lang="ja">デジモンアオノアカシ</title>
   </anime>
   <anime aid="20238">
     <title type="main" xml:lang="x-jat">Mato Seihei no Slave 3</title>
@@ -135201,8 +135233,10 @@
     <title type="main" xml:lang="x-zht">Di Ling Ai: Shui Xin Chan</title>
     <title type="official" xml:lang="zh-Hans">缔灵爱水心缠</title>
     <title type="syn" xml:lang="en">Divine Love 2</title>
+    <title type="syn" xml:lang="en">Divine Love 2nd Season</title>
     <title type="syn" xml:lang="en">Divine Love: Entwined Water Hearts</title>
     <title type="syn" xml:lang="en">Divine Love: Water Heart Entwine</title>
+    <title type="syn" xml:lang="x-zht">Di Ling Ai 2nd Season</title>
     <title type="syn" xml:lang="zh-Hans">缔灵爱之默水玲珑2</title>
     <title type="syn" xml:lang="zh-Hans">缔灵爱之默水玲珑第二季</title>
   </anime>
@@ -135490,6 +135524,7 @@
   <anime aid="20321">
     <title type="main" xml:lang="x-jat">Ochiru Part Tsuma: Toshishita Otoko to no Jouji ni Oboreta Hate ni...</title>
     <title type="official" xml:lang="ja">堕ちるパート妻 年下男との情事に溺れた果てに...</title>
+    <title type="syn" xml:lang="ko">타락하는 알바 아내</title>
   </anime>
   <anime aid="20322">
     <title type="main" xml:lang="x-jat">Boku no Suki na Hito ga Suki na Hito</title>
@@ -135546,6 +135581,7 @@
     <title type="main" xml:lang="x-jat">Majime na Kimi ni Hamaru Karada The Animation</title>
     <title type="official" xml:lang="ja">真面目なキミにハマるカラダ THE ANIMATION</title>
     <title type="syn" xml:lang="en">Loosen Up</title>
+    <title type="syn" xml:lang="ko">성실한 너에게 빠지는 육체</title>
   </anime>
   <anime aid="20334">
     <title type="main" xml:lang="x-jat">Tefuda ga Oome no Victoria 2</title>
@@ -135556,7 +135592,6 @@
     <title type="official" xml:lang="en">Spiritual Realm Walker</title>
     <title type="official" xml:lang="zh-Hans">灵境行者</title>
     <title type="syn" xml:lang="en">Spirit Realm Walker</title>
-    <title type="syn" xml:lang="en">The Spirealm Voyager</title>
     <title type="syn" xml:lang="zh-Hant">Ling Jing Xing Zhe</title>
   </anime>
   <anime aid="20336">
@@ -135574,6 +135609,7 @@
     <title type="official" xml:lang="en">The Shy Snow Woman and the Cursed Ring</title>
     <title type="official" xml:lang="ja">人付き合いが苦手な未亡人の雪女さんと呪いの指輪</title>
     <title type="syn" xml:lang="en">The Lonely Snow Widow and the Cursed Ring</title>
+    <title type="syn" xml:lang="ko">낯가림 심한 미망인 설녀와 저주의 반지</title>
     <title type="syn" xml:lang="zh-Hant">不擅交際的未亡人雪女與詛咒戒指</title>
   </anime>
   <anime aid="20341">
@@ -135819,7 +135855,9 @@
   </anime>
   <anime aid="20400">
     <title type="main" xml:lang="x-kot">Laon-ui Namja</title>
+    <title type="official" xml:lang="en">Seeing Double</title>
     <title type="official" xml:lang="ko">라온의 남자</title>
+    <title type="official" xml:lang="zh-Hans">罗温的男人</title>
   </anime>
   <anime aid="20401">
     <title type="main" xml:lang="x-jat">Kajitsu The Animation</title>
@@ -135835,11 +135873,12 @@
   </anime>
   <anime aid="20404">
     <title type="main" xml:lang="x-jat">Neko to Ryuu (2027)</title>
+    <title type="official" xml:lang="en">The Cat and the Dragon (2027)</title>
     <title type="official" xml:lang="ja">猫と竜 (2027)</title>
-    <title type="syn" xml:lang="en">The Cat and the Dragon (2027)</title>
   </anime>
   <anime aid="20405">
     <title type="main" xml:lang="x-jat">Shin Oishinbo</title>
+    <title type="official" xml:lang="en">Shin Oishinbo</title>
     <title type="official" xml:lang="ja">新 美味しんぼ</title>
   </anime>
   <anime aid="20406">
@@ -135849,9 +135888,9 @@
   </anime>
   <anime aid="20407">
     <title type="main" xml:lang="x-jat">Futsutsuka na Akujo de wa Gozaimasu ga: Suuguu Chouso Torikae Den (2027)</title>
+    <title type="official" xml:lang="en">Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the Maiden Court (2027)</title>
     <title type="official" xml:lang="ja">ふつつかな悪女ではございますが ~雛宮蝶鼠とりかえ伝~ (2027)</title>
     <title type="short" xml:lang="x-jat">Futsuka S2</title>
-    <title type="syn" xml:lang="en">Though I Am an Inept Villainess: Tale of the Butterfly-Rat Body Swap in the Maiden Court (2027)</title>
   </anime>
   <anime aid="20408">
     <title type="main" xml:lang="x-jat">Grand Blue Season 4</title>
@@ -135862,10 +135901,13 @@
     <title type="card" xml:lang="ja">OVA お隣の贄</title>
     <title type="main" xml:lang="x-jat">Otonari no Nie</title>
     <title type="official" xml:lang="ja">お隣の贄</title>
+    <title type="syn" xml:lang="en">The Neighborhood Offering</title>
+    <title type="syn" xml:lang="ko">이웃집의 산제물</title>
   </anime>
   <anime aid="20410">
     <title type="main" xml:lang="x-jat">Odekake Hololive</title>
     <title type="official" xml:lang="ja">おでかけホロライブ</title>
+    <title type="short" xml:lang="x-jat">odeholo</title>
   </anime>
   <anime aid="20411">
     <title type="main" xml:lang="x-jat">Katainaka no Ossan, Kensei ni Naru III</title>
@@ -136033,6 +136075,7 @@
   <anime aid="20442">
     <title type="main" xml:lang="x-jat">Oushun Jogakuin no Danyuu</title>
     <title type="official" xml:lang="ja">桜春女学院の男優</title>
+    <title type="syn" xml:lang="en">Backstage at Oushun Academy</title>
     <title type="syn" xml:lang="ko">오우슌 사립 여학교의 남배우</title>
   </anime>
   <anime aid="20443">
@@ -136051,10 +136094,6 @@
     <title type="main" xml:lang="x-jat">Dorei kara no Kitai to Hyouka no Sei de Sakushu Dekinai no Da ga</title>
     <title type="official" xml:lang="ja">奴隷からの期待と評価のせいで搾取できないのだが</title>
     <title type="syn" xml:lang="en">I Can`t Exploit It Because of the Expectations and Evaluation from Slaves</title>
-  </anime>
-  <anime aid="20446">
-    <title type="main" xml:lang="x-jat">Backstage at Oushun Academy</title>
-    <title type="official" xml:lang="ja">Oushun Jogakuin no Danyuu</title>
   </anime>
   <anime aid="20447">
     <title type="main" xml:lang="x-jat">Koneko no Haitatsuin Uunyan</title>
@@ -136149,6 +136188,7 @@
   <anime aid="20463">
     <title type="main" xml:lang="x-jat">Yuu-san Chi! from Yuu-hachi</title>
     <title type="official" xml:lang="ja">ゆうさんち! from 遊ハち</title>
+    <title type="syn" xml:lang="fr">Welcome to Yu-hachi`s House!</title>
     <title type="syn" xml:lang="x-jat">Yuusanchi! from Yuu-hachi</title>
     <title type="syn" xml:lang="x-jat">Yuusanchi! from Yuuhachi</title>
   </anime>
@@ -136205,11 +136245,14 @@
   </anime>
   <anime aid="20476">
     <title type="main" xml:lang="x-zht">Wan Jie Zhizun</title>
+    <title type="official" xml:lang="en">Supreme of All Realms</title>
     <title type="official" xml:lang="zh-Hans">万界至尊</title>
   </anime>
   <anime aid="20477">
     <title type="main" xml:lang="x-zht">Wan Jie Zhizun Di Er Ji</title>
+    <title type="official" xml:lang="en">Supreme of All Realms (2023)</title>
     <title type="official" xml:lang="zh-Hans">万界至尊 第二季</title>
+    <title type="syn" xml:lang="zh-Hans">万界至尊 第三季</title>
   </anime>
   <anime aid="20478">
     <title type="main" xml:lang="x-zht">Dalisi Rizhi 3</title>
@@ -136237,10 +136280,6 @@
   <anime aid="20481">
     <title type="main" xml:lang="x-zht">Wu Di de Zuqiu</title>
     <title type="official" xml:lang="zh-Hans">吴狄的足球</title>
-  </anime>
-  <anime aid="20482">
-    <title type="main" xml:lang="x-zht">Wo Yeye</title>
-    <title type="official" xml:lang="zh-Hans">我爷爷</title>
   </anime>
   <anime aid="20483">
     <title type="main" xml:lang="x-zht">Wu Tian Yu Shang 2035</title>
@@ -136391,7 +136430,9 @@
   <anime aid="20516">
     <title type="main" xml:lang="x-zht">Luo Xiaohei Zhanji (2026)</title>
     <title type="official" xml:lang="zh-Hans">罗小黑战记 (2026)</title>
+    <title type="syn" xml:lang="en">The Legend of Luoxiaohei Preschool Arc</title>
     <title type="syn" xml:lang="x-jat">Luo Xiaohei Zhanji: Xueqian Pian</title>
+    <title type="syn" xml:lang="x-zht">Luo Xiao Hei Zhanji (2026)</title>
     <title type="syn" xml:lang="zh-Hans">罗小黑战记 学前篇</title>
   </anime>
   <anime aid="20517">
@@ -136413,8 +136454,8 @@
   </anime>
   <anime aid="20521">
     <title type="main" xml:lang="x-jat">Spirit Circle</title>
+    <title type="official" xml:lang="en">Spirit Circle</title>
     <title type="official" xml:lang="ja">スピリットサークル</title>
-    <title type="syn" xml:lang="en">Spirit Circle</title>
   </anime>
   <anime aid="20522">
     <title type="main" xml:lang="x-kot">Seonhwagongjuwa Son Ogong</title>
@@ -136476,15 +136517,15 @@
   </anime>
   <anime aid="20535">
     <title type="main" xml:lang="x-jat">Spy x Family (2027)</title>
+    <title type="official" xml:lang="en">Spy x Family (2027)</title>
     <title type="official" xml:lang="ja">SPY×FAMILY (2027)</title>
-    <title type="syn" xml:lang="en">Spy x Family (2027)</title>
     <title type="syn" xml:lang="en">Spy x Family S4</title>
     <title type="syn" xml:lang="en">Spy x Family Season 4</title>
   </anime>
   <anime aid="20536">
-    <title type="main" xml:lang="x-jat">Gekijouban Spy x Family</title>
-    <title type="official" xml:lang="ja">劇場版 SPY×FAMILY</title>
-    <title type="syn" xml:lang="en">Spy x Family the Movie</title>
+    <title type="main" xml:lang="x-jat">Spy x Family the Movie 2</title>
+    <title type="official" xml:lang="ja">SPY×FAMILY THE MOVIE 2</title>
+    <title type="syn" xml:lang="en">Spy x Family the Movie 2</title>
   </anime>
   <anime aid="20537">
     <title type="main" xml:lang="x-jat">Hololive Alternative Dawn Blue</title>
@@ -136496,10 +136537,12 @@
   </anime>
   <anime aid="20539">
     <title type="main" xml:lang="x-kot">Secret Jouju: Byeorui Yeosin</title>
+    <title type="official" xml:lang="en">Secret Jouju: Guardians of Star</title>
     <title type="official" xml:lang="ko">시크릿 쥬쥬 별의 여신</title>
   </anime>
   <anime aid="20540">
     <title type="main" xml:lang="x-kot">Secret Jouju: Byeol-ui Boseog</title>
+    <title type="official" xml:lang="en">Secret Jouju: Bijou of Star</title>
     <title type="official" xml:lang="ko">시크릿쥬쥬 별의 보석</title>
   </anime>
   <anime aid="20541">
@@ -136622,6 +136665,7 @@
     <title type="main" xml:lang="x-zht">Dou Po Cangqiong Movie: Shuang Di Zhi Zhan</title>
     <title type="official" xml:lang="en">Battle Through the Heavens: Battle of the Two Emperors</title>
     <title type="official" xml:lang="zh-Hans">斗破苍穹剧场版 双帝之战</title>
+    <title type="syn" xml:lang="en">Battle Through the Heavens Movie Duel of the Two Dou Emperors</title>
     <title type="syn" xml:lang="en">Battle Through the Heavens Movie: Battle of the Two Emperors</title>
     <title type="syn" xml:lang="en">Battle Through the Heavens: The Battle of Two Emperors</title>
     <title type="syn" xml:lang="x-zht">Doupo Cangqiong Juchang Ban: Shuang Di Zhi Zhan</title>
@@ -136647,19 +136691,25 @@
   </anime>
   <anime aid="20569">
     <title type="main" xml:lang="x-zht">Qiongding Zhi Shang</title>
+    <title type="official" xml:lang="en">Above the Dome</title>
     <title type="official" xml:lang="zh-Hans">穹顶之上</title>
+    <title type="syn" xml:lang="zh-Hans">穹顶之上 AI漫剧版</title>
   </anime>
   <anime aid="20570">
     <title type="main" xml:lang="x-zht">Tian Qi Zhi Men</title>
     <title type="official" xml:lang="zh-Hans">天启之门</title>
+    <title type="syn" xml:lang="en">The Portal of Awakening</title>
+    <title type="syn" xml:lang="zh-Hans">天启之门 AI漫剧版</title>
   </anime>
   <anime aid="20571">
-    <title type="main" xml:lang="x-zht">Jie Mingdeng</title>
+    <title type="main" xml:lang="x-zht">Jie Ming Deng</title>
     <title type="official" xml:lang="zh-Hans">借命灯</title>
+    <title type="syn" xml:lang="zh-Hans">借命灯 AI漫剧版</title>
   </anime>
   <anime aid="20572">
-    <title type="main" xml:lang="x-zht">Gui Jia Zhongkui</title>
+    <title type="main" xml:lang="x-zht">Gui Jia Zhong Kui</title>
     <title type="official" xml:lang="zh-Hans">鬼甲钟馗</title>
+    <title type="syn" xml:lang="zh-Hans">鬼甲钟馗 AI漫剧版</title>
   </anime>
   <anime aid="20573">
     <title type="main" xml:lang="x-jat">Isekai Kuimetsu No Same</title>
@@ -136677,9 +136727,352 @@
     <title type="official" xml:lang="ja">オタク友達とのセックスは最高に気持ちいい THE ANIMATION</title>
   </anime>
   <anime aid="20576">
-    <title type="main" xml:lang="x-zht">Ao Feng</title>
+    <title type="main" xml:lang="x-zht">Aofeng</title>
     <title type="official" xml:lang="en">Allure of the Warring Goddess</title>
     <title type="official" xml:lang="zh-Hans">傲风</title>
+    <title type="syn" xml:lang="x-zht">Ao Feng</title>
+  </anime>
+  <anime aid="20577">
+    <title type="main" xml:lang="x-jat">Umineko no Naku Koro ni (Shinsaku Animation)</title>
+    <title type="official" xml:lang="ja">うみねこのなく頃に (新作アニメーション)</title>
+    <title type="syn" xml:lang="en">Umineko: When They Cry (New Animation)</title>
+  </anime>
+  <anime aid="20578">
+    <title type="main" xml:lang="x-zht">Ling Tian Du Zun Di Er Ji</title>
+    <title type="official" xml:lang="zh-Hans">凌天独尊 第二季</title>
+    <title type="syn" xml:lang="en">Celestial Above All 2</title>
+    <title type="syn" xml:lang="en">Celestial Above All 2nd Season</title>
+    <title type="syn" xml:lang="en">Celestial Above All S2</title>
+    <title type="syn" xml:lang="en">Celestial Above All Season 2</title>
+  </anime>
+  <anime aid="20579">
+    <title type="main" xml:lang="x-jat">Meitantei Conan: Futari no Sherlock</title>
+    <title type="official" xml:lang="ja">名探偵コナン ふたりの名探偵</title>
+    <title type="syn" xml:lang="en">Detective Conan: The Two Great Detectives</title>
+  </anime>
+  <anime aid="20580">
+    <title type="main" xml:lang="x-jat">Kaette Kita Gegege no Kitarou: Hyaku Ichi Monogatari</title>
+    <title type="official" xml:lang="ja">帰ってきたゲゲゲの鬼太郎 百壱物語</title>
+    <title type="syn" xml:lang="en">Return of Spooky Kitarou: The 101st Tale</title>
+  </anime>
+  <anime aid="20581">
+    <title type="main" xml:lang="x-zht">Wei Jiang: Xiangfu Qi Xin</title>
+    <title type="official" xml:lang="zh-Hans">维将-降伏其心</title>
+    <title type="syn" xml:lang="zh-Hans">维将 第2季</title>
+  </anime>
+  <anime aid="20582">
+    <title type="main" xml:lang="x-jat">Eikyuu Shimei Onegaishimasu!</title>
+    <title type="official" xml:lang="en">Make It an Eternity</title>
+    <title type="official" xml:lang="ja">永久指名おねがいします!</title>
+  </anime>
+  <anime aid="20583">
+    <title type="main" xml:lang="x-jat">Koe ga Dasenai Shoujo wa "Kanojo ga Yasashi Sugiru" to Omotte Iru</title>
+    <title type="official" xml:lang="ja">声がだせない少女は『彼女が優しすぎる』と思っている</title>
+  </anime>
+  <anime aid="20584">
+    <title type="main" xml:lang="x-jat">Evergreen</title>
+    <title type="official" xml:lang="ja">エバーグリーン</title>
+  </anime>
+  <anime aid="20585">
+    <title type="main" xml:lang="x-jat">Uchuu Senkan Yamato: Kanketsuhen Zero - Mugen Kouro</title>
+    <title type="official" xml:lang="ja">宇宙戦艦ヤマト 完結編ゼロ 無限航路</title>
+  </anime>
+  <anime aid="20586">
+    <title type="main" xml:lang="x-zht">Huang Shen Lu Zhi Sheng Long Yan</title>
+    <title type="official" xml:lang="zh-Hans">荒神录之升龙宴</title>
+  </anime>
+  <anime aid="20587">
+    <title type="main" xml:lang="x-jat">Koudo ni Hattatsu Shita Igaku wa Mahou to Kubetsu ga Tsukanai</title>
+    <title type="official" xml:lang="ja">高度に発達した医学は魔法と区別がつかない</title>
+    <title type="syn" xml:lang="en">The Isekai Doctor</title>
+  </anime>
+  <anime aid="20588">
+    <title type="main" xml:lang="x-jat">Esper Mami (2027)</title>
+    <title type="official" xml:lang="ja">エスパー魔美 (2027)</title>
+    <title type="syn" xml:lang="en">Mami the Psychic</title>
+  </anime>
+  <anime aid="20589">
+    <title type="main" xml:lang="x-jat">Sotsugyou Album no Kanojo-tachi</title>
+    <title type="official" xml:lang="ja">卒業アルバムの彼女たち</title>
+    <title type="syn" xml:lang="en">The Heroines in My Graduation Albums</title>
+  </anime>
+  <anime aid="20590">
+    <title type="main" xml:lang="x-jat">Toushin Tenseiki</title>
+    <title type="official" xml:lang="ja">闘神転生記</title>
+    <title type="syn" xml:lang="en">Doom Breaker</title>
+  </anime>
+  <anime aid="20591">
+    <title type="main" xml:lang="x-zht">Huo Wang</title>
+    <title type="official" xml:lang="en">Dao of the Bizarre Immortal</title>
+    <title type="official" xml:lang="zh-Hans">火旺</title>
+    <title type="syn" xml:lang="x-zht">Dao Guiyi Xian</title>
+    <title type="syn" xml:lang="x-zht">Huowang</title>
+    <title type="syn" xml:lang="zh-Hans">道诡异仙</title>
+  </anime>
+  <anime aid="20593">
+    <title type="main" xml:lang="x-jat">Chopper`s (Season 2)</title>
+    <title type="official" xml:lang="ja">CHOPPER`S (シーズン2)</title>
+  </anime>
+  <anime aid="20594">
+    <title type="main" xml:lang="x-jat">Takopii no Genzai:  Arigatou, Mata Ashita</title>
+    <title type="official" xml:lang="ja">タコピーの原罪 -ありがとう, また明日-</title>
+  </anime>
+  <anime aid="20595">
+    <title type="main" xml:lang="x-zht">Ling Long: Luozi Wu Hui</title>
+    <title type="official" xml:lang="zh-Hans">灵笼: 落子无悔</title>
+    <title type="syn" xml:lang="en">Ling Cage: No Regrets</title>
+    <title type="syn" xml:lang="zh-Hans">灵笼:落子无悔</title>
+  </anime>
+  <anime aid="20596">
+    <title type="main" xml:lang="x-jat">Sekigan, Sekiwan, Sekkyaku no Majutsushi</title>
+    <title type="official" xml:lang="ja">隻眼・隻腕・隻脚の魔術師</title>
+    <title type="syn" xml:lang="en">The One-Eyed, One-Armed, One-Legged Sorcerer</title>
+  </anime>
+  <anime aid="20597">
+    <title type="main" xml:lang="x-jat">BeyWarriors: BeyRaiderz</title>
+    <title type="official" xml:lang="ja">ベイウォーリアーズ ベイレイダーズ</title>
+    <title type="syn" xml:lang="en">Beyraiderz Shogun</title>
+  </anime>
+  <anime aid="20598">
+    <title type="main" xml:lang="x-jat">Ogami Tsumiki to Ki Nichijou.</title>
+    <title type="official" xml:lang="ja">尾守つみきと奇日常.</title>
+    <title type="syn" xml:lang="en">Tsumiki Ogami`s Not-So-Ordinary Life</title>
+  </anime>
+  <anime aid="20599">
+    <title type="main" xml:lang="x-jat">Yancha Gal no Anjou-san</title>
+    <title type="official" xml:lang="ja">やんちゃギャルの安城さん</title>
+    <title type="syn" xml:lang="en">Anjo the Mischievous Gal</title>
+  </anime>
+  <anime aid="20600">
+    <title type="main" xml:lang="x-jat">Maydare Tensei Monogatari</title>
+    <title type="official" xml:lang="ja">メイデーア転生物語</title>
+    <title type="syn" xml:lang="en">Tales of Reincarnation in Maydare</title>
+  </anime>
+  <anime aid="20601">
+    <title type="main" xml:lang="x-jat">Suieibu Kanojo ha Kashidashicyuu.</title>
+    <title type="official" xml:lang="ja">水泳部カノジョは貸出中。</title>
+  </anime>
+  <anime aid="20602">
+    <title type="main" xml:lang="x-jat">Biohazard: Fragments</title>
+    <title type="official" xml:lang="ja">BIOHAZARD fragments</title>
+  </anime>
+  <anime aid="20603">
+    <title type="main" xml:lang="x-jat">Karada ni Ii Otoko</title>
+    <title type="official" xml:lang="en">He Does a Body Good</title>
+  </anime>
+  <anime aid="20604">
+    <title type="main" xml:lang="x-zht">Zhen Hun Jie Di Wu Ji</title>
+    <title type="official" xml:lang="en">Rakshasa Street 5</title>
+    <title type="official" xml:lang="zh-Hans">镇魂街 第五季</title>
+    <title type="syn" xml:lang="en">Rakshasa Street 5th Season</title>
+    <title type="syn" xml:lang="x-zht">Zhen Hun Jie 5</title>
+    <title type="syn" xml:lang="x-zht">Zhen Hun Jie 5th Season</title>
+    <title type="syn" xml:lang="x-zht">Zhen Hun Jie: Wangguo Fenzheng Pian</title>
+    <title type="syn" xml:lang="zh-Hans">镇魂街 王国纷争篇</title>
+  </anime>
+  <anime aid="20605">
+    <title type="main" xml:lang="x-jat">Black Night Parade</title>
+    <title type="official" xml:lang="ja">ブラックナイトパレード</title>
+    <title type="syn" xml:lang="en">Black Night Parade</title>
+  </anime>
+  <anime aid="20606">
+    <title type="main" xml:lang="x-jat">Tensei Majo wa Horobi o Tsugeru</title>
+    <title type="official" xml:lang="ja">転生魔女は滅びを告げる</title>
+    <title type="syn" xml:lang="en">A Reincarnated Witch Spells Doom</title>
+  </anime>
+  <anime aid="20607">
+    <title type="main" xml:lang="x-jat">Futsuu no Keion Bu</title>
+    <title type="official" xml:lang="en">Girl Meets Rock!</title>
+    <title type="official" xml:lang="ja">ふつうの軽音部</title>
+  </anime>
+  <anime aid="20608">
+    <title type="main" xml:lang="x-jat">Zeikin de Katta Hon</title>
+    <title type="official" xml:lang="ja">税金で買った本</title>
+  </anime>
+  <anime aid="20609">
+    <title type="kana" xml:lang="ja">エクソシストのキヨシくん</title>
+    <title type="main" xml:lang="x-jat">Exorcist no Kiyoshi-kun</title>
+    <title type="official" xml:lang="en">Ultimate Exorcist Kiyoshi</title>
+    <title type="official" xml:lang="ja">悪祓士のキヨシくん</title>
+  </anime>
+  <anime aid="20610">
+    <title type="main" xml:lang="x-jat">Haru no Arashi to Monster</title>
+    <title type="official" xml:lang="ja">春の嵐とモンスター</title>
+    <title type="syn" xml:lang="en">Spring Storm and Monster</title>
+  </anime>
+  <anime aid="20613">
+    <title type="main" xml:lang="en">Hero of Robots</title>
+    <title type="official" xml:lang="zh">機鬥勇者 機甲英雄</title>
+  </anime>
+  <anime aid="20614">
+    <title type="main" xml:lang="en">Hero of Robots 2nd Season</title>
+    <title type="official" xml:lang="zh">機鬥勇者 機甲英雄 第二季</title>
+  </anime>
+  <anime aid="20615">
+    <title type="main" xml:lang="x-zht">Qian Ting Zong Dong Yuan: Xun Long</title>
+    <title type="official" xml:lang="zh">潜艇总动员：寻龙</title>
+  </anime>
+  <anime aid="20616">
+    <title type="main" xml:lang="x-jat">Ochikobore Eji Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.</title>
+    <title type="official" xml:lang="ja">落ちこぼれ衛士見習いの少年. (実は) 最強最悪の暗殺者.</title>
+  </anime>
+  <anime aid="20617">
+    <title type="main" xml:lang="x-jat">Mado (2027)</title>
+    <title type="official" xml:lang="en">Window Between Us</title>
+    <title type="official" xml:lang="ja">窓 (2027)</title>
+  </anime>
+  <anime aid="20618">
+    <title type="main" xml:lang="x-zht">Xue Zhong Han Dao Xing</title>
+    <title type="official" xml:lang="en">Warriors Brisk in Snow</title>
+    <title type="official" xml:lang="zh-Hans">雪中悍刀行</title>
+    <title type="syn" xml:lang="en">Fierce Sabre in the Snow</title>
+    <title type="syn" xml:lang="en">Sword Snow Stride</title>
+  </anime>
+  <anime aid="20619">
+    <title type="main" xml:lang="x-zht">Qu Ni de Dao</title>
+    <title type="official" xml:lang="zh-Hans">去你的岛</title>
+  </anime>
+  <anime aid="20620">
+    <title type="main" xml:lang="x-jat">Hoshitabi Shounen</title>
+    <title type="official" xml:lang="ja">星旅少年</title>
+    <title type="syn" xml:lang="en">Star Tripper</title>
+  </anime>
+  <anime aid="20621">
+    <title type="main" xml:lang="x-jat">Tougen Anki: Nikkou Kegon no Taki Hen (2027)</title>
+    <title type="official" xml:lang="en">Tougen Anki: Nikko Kegon Falls Arc (2027)</title>
+    <title type="official" xml:lang="ja">桃源暗鬼~日光・華厳の滝編~ (2027)</title>
+  </anime>
+  <anime aid="20622">
+    <title type="main" xml:lang="x-jat">Bottle George</title>
+    <title type="official" xml:lang="ja">ボトルジョージ</title>
+  </anime>
+  <anime aid="20623">
+    <title type="main" xml:lang="x-jat">Last Boss Shoujo Akari: Watashi Yori Tsuyoi Yatsu ni Ai ni Gendai ni Iku</title>
+    <title type="official" xml:lang="ja">ラスボス少女アカリ~ワタシより強いやつに会いに現代に行く~</title>
+    <title type="syn" xml:lang="en">Akari the Final Boss Girl</title>
+  </anime>
+  <anime aid="20624">
+    <title type="main" xml:lang="x-jat">Gekijouban Boku no Hero Academia</title>
+    <title type="official" xml:lang="ja">劇場版 僕のヒーローアカデミア</title>
+    <title type="syn" xml:lang="en">My Hero Academia the Movie</title>
+  </anime>
+  <anime aid="20625">
+    <title type="main" xml:lang="x-jat">Suieibu Kanojo ha Kashidashicyuu</title>
+    <title type="official" xml:lang="ja">水泳部カノジョは貸出中</title>
+  </anime>
+  <anime aid="20626">
+    <title type="main" xml:lang="x-jat">Ao Ashi Season 2 (2027)</title>
+    <title type="official" xml:lang="en">Aoashi Season 2 (2027)</title>
+    <title type="official" xml:lang="ja">アオアシ Season2 (2027)</title>
+  </anime>
+  <anime aid="20627">
+    <title type="main" xml:lang="x-jat">Gekijouban Dan Da Dan</title>
+    <title type="official" xml:lang="ja">劇場版ダンダダン</title>
+    <title type="syn" xml:lang="en">Dan Da Dan the Movie</title>
+  </anime>
+  <anime aid="20628">
+    <title type="main" xml:lang="x-jat">Katekyou Hitman Reborn! (Shin Project)</title>
+    <title type="official" xml:lang="ja">家庭教師ヒットマンREBORN! (新プロジェクト)</title>
+  </anime>
+  <anime aid="20630">
+    <title type="card" xml:lang="ja">TANK CHAIR-戦車椅子- SEASON2</title>
+    <title type="main" xml:lang="x-jat">Tank Chair Season 2</title>
+    <title type="official" xml:lang="ja">TANK CHAIR SEASON2</title>
+  </anime>
+  <anime aid="20631">
+    <title type="main" xml:lang="x-jat">Mob-gao Reijou: Otomege Sekai no Akuyaku Reijou ni Tensei Shita no ni Doushite Kou Natta</title>
+    <title type="official" xml:lang="ja">モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～</title>
+  </anime>
+  <anime aid="20632">
+    <title type="main" xml:lang="x-jat">Fate/Grand Order 11th Anniversary Movie: Cosmos in the Lostbelt</title>
+    <title type="official" xml:lang="ja">「Fate/Grand Order」11th Anniversary Movie -Cosmos in the Lostbelt-</title>
+  </anime>
+  <anime aid="20633">
+    <title type="main" xml:lang="x-jat">Mukuchi de Bakunyuu na Neko-kei Osananajimi ga Ura de wa Hatsujou Dosukebe Mode de Ore ni Natsuite Kurunda ga!?</title>
+    <title type="official" xml:lang="ja">無口で爆乳な猫系幼馴染が裏では発情ドスケベモードで俺に懐いてくるんだが!?</title>
+  </anime>
+  <anime aid="20634">
+    <title type="main" xml:lang="x-jat">Ikkitousen: Archetype Advent</title>
+    <title type="official" xml:lang="ja">一騎当千 Archetype Advent</title>
+  </anime>
+  <anime aid="20635">
+    <title type="main" xml:lang="x-jat">Kikansha no Mahou wa Tokubetsu Desu 3</title>
+    <title type="official" xml:lang="ja">帰還者の魔法は特別です 3</title>
+    <title type="syn" xml:lang="en">A Returner`s Magic Should Be Special 3</title>
+  </anime>
+  <anime aid="20636">
+    <title type="main" xml:lang="x-jat">Tensei Shitara Ken Deshita III</title>
+    <title type="official" xml:lang="ja">転生したら剣でした III</title>
+    <title type="syn" xml:lang="en">Reincarnated as a Sword III</title>
+  </anime>
+  <anime aid="20637">
+    <title type="main" xml:lang="x-jat">Tsuihou Sareta Cheat Fuyo Majutsushi wa Kimama na Second Life o Ouka Suru. Ore wa Buki dake Janaku, Arayuru Mono ni "Kyouka Point" o Fuyo Dekirushi, Ore no Ishi de Itsu demo Kouka o Kaijo Dekiru Kedo, Nokotta Hitotachi Daijoubu? Hangure Hen</title>
+    <title type="official" xml:lang="ja">追放されたチート付与魔術師は気ままなセカンドライフを謳歌する. ~俺は武器だけじゃなく, あらゆるものに『強化ポイント』を付与できるし, 俺の意思でいつでも効果を解除できるけど, 残った人たち大丈夫?~ 半グレ編</title>
+    <title type="syn" xml:lang="en">The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life Thug Arc</title>
+  </anime>
+  <anime aid="20638">
+    <title type="main" xml:lang="x-jat">Tensei Shitara Slime Datta Ken Dai 4 Ki (2028)</title>
+    <title type="official" xml:lang="ja">転生したらスライムだった件 第4期 (2028)</title>
+    <title type="syn" xml:lang="en">That Time I Got Reincarnated as a Slime (2028)</title>
+  </anime>
+  <anime aid="20639">
+    <title type="main" xml:lang="x-zht">Da Zhu Zai Nian Fan 3</title>
+    <title type="official" xml:lang="en">The Great Ruler 3</title>
+    <title type="official" xml:lang="zh-Hans">大主宰年番3</title>
+    <title type="short" xml:lang="en">TGR 3</title>
+    <title type="syn" xml:lang="en">Da Zhuzai 3D 3rd Season</title>
+    <title type="syn" xml:lang="en">The Great Ruler 3rd Season</title>
+    <title type="syn" xml:lang="en">The Great Ruler S3</title>
+    <title type="syn" xml:lang="x-zht">Da Zhuzai (2023) 3rd Season</title>
+    <title type="syn" xml:lang="x-zht">Da Zhuzai: Nian Fan 3</title>
+    <title type="syn" xml:lang="zh-Hans">大主宰 年番3</title>
+    <title type="syn" xml:lang="zh-Hans">大主宰 第三季</title>
+    <title type="syn" xml:lang="zh-Hans">大主宰3</title>
+  </anime>
+  <anime aid="20640">
+    <title type="main" xml:lang="x-jat">Hibiku Kokoro no Yume</title>
+    <title type="official" xml:lang="ja">響く心の夢</title>
+  </anime>
+  <anime aid="20641">
+    <title type="main" xml:lang="x-jat">Hotaru no Yomeiri (2027)</title>
+    <title type="official" xml:lang="ja">ホタルの嫁入り (2027)</title>
+    <title type="syn" xml:lang="en">Firefly Wedding (2027)</title>
+  </anime>
+  <anime aid="20642">
+    <title type="main" xml:lang="x-zht">Guimi Zhi Zhu: Wu Mian Ren Pian</title>
+    <title type="official" xml:lang="en">Lord of Mysteries Season 2</title>
+  </anime>
+  <anime aid="20643">
+    <title type="main" xml:lang="x-jat">New Glass: The Movie</title>
+    <title type="official" xml:lang="ja">New Glass: The Movie</title>
+  </anime>
+  <anime aid="20644">
+    <title type="main" xml:lang="x-jat">Black Clover Final Season</title>
+    <title type="official" xml:lang="ja">ブラッククローバー Final Season</title>
+    <title type="syn" xml:lang="en">Black Clover Final Season</title>
+  </anime>
+  <anime aid="20645">
+    <title type="main" xml:lang="x-jat">Tensei Shita Daiseijo wa, Seijo de Aru Koto o Hitakakusu 2</title>
+    <title type="official" xml:lang="ja">転生した大聖女は, 聖女であることをひた隠す 2</title>
+    <title type="syn" xml:lang="en">A Tale of the Secret Saint 2</title>
+  </anime>
+  <anime aid="20646">
+    <title type="main" xml:lang="x-zht">Wan Xiang Zhi Wang</title>
+    <title type="official" xml:lang="en">Absolute Resonance</title>
+    <title type="official" xml:lang="zh-Hans">万相之王</title>
+  </anime>
+  <anime aid="20647">
+    <title type="main" xml:lang="x-jat">Ao no Hako Season 3</title>
+    <title type="official" xml:lang="ja">アオのハコ Season3</title>
+    <title type="syn" xml:lang="en">Blue Box Season 3</title>
+  </anime>
+  <anime aid="20648">
+    <title type="main" xml:lang="x-jat">Chou Kaguya Meshi!</title>
+    <title type="official" xml:lang="ja">超かぐやメシ!</title>
+  </anime>
+  <anime aid="20649">
+    <title type="main" xml:lang="x-zht">San Ti Duanpian Ji: Pingxing Zhi Jing</title>
+    <title type="official" xml:lang="zh-Hans">三体短篇集：平行之境</title>
   </anime>
 </animetitles>
-<!-- Created: Sun Nov 29 03:00:06 2026 (17153 anime, 102375 titles) -->
+<!-- Created: Mon Dec 28 03:00:07 2026 (17206 anime, 102662 titles) -->
