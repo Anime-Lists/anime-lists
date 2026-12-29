@@ -38115,7 +38115,13 @@
   <anime anidbid="20515" tvdbid="484794" defaulttvdbseason="1" tmdbtv="341023" tmdbseason="1">
     <name>Shiba-tsuki Bukken</name>
   </anime>
+  <anime anidbid="20521" tvdbid="484832" defaulttvdbseason="1" tmdbtv="341099" tmdbseason="1">
+    <name>Spirit Circle</name>
+  </anime>
   <anime anidbid="20568" tvdbid="485696" defaulttvdbseason="1" tmdbtv="343645" tmdbseason="1">
     <name>Funtasic Precure!</name>
+  </anime>
+  <anime anidbid="20618" tvdbid="486528" defaulttvdbseason="1" tmdbtv="297921" tmdbseason="1">
+    <name>Xue Zhong Han Dao Xing</name>
   </anime>
 </anime-list>
