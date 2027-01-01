@@ -9353,7 +9353,7 @@
   <anime anidbid="2905" tvdbid="79544" defaulttvdbseason="0" tmdbtv="25722" tmdbseason="0">
     <name>Kodomo no Omocha</name>
   </anime>
-  <anime anidbid="2907" tvdbid="79658" defaulttvdbseason="2" tmdbtv="37558" tmdbseason="2">
+  <anime anidbid="2907" tvdbid="79658" defaulttvdbseason="2" tmdbtv="37558" tmdbseason="1" tmdboffset="26">
     <name>Shen Diao Xia Lu II: Xiang Yang Feng Yun</name>
   </anime>
   <anime anidbid="2908" tvdbid="72858" defaulttvdbseason="a" tmdbtv="15130" tmdbseason="a">
@@ -10061,7 +10061,7 @@
   <anime anidbid="3352" tvdbid="261465" defaulttvdbseason="1" tmdbtv="115453" tmdbseason="1">
     <name>Natsuki Crisis</name>
   </anime>
-  <anime anidbid="3353" tvdbid="72848" defaulttvdbseason="2" tmdbtv="28954" tmdbseason="2">
+  <anime anidbid="3353" tvdbid="72848" defaulttvdbseason="2" tmdbtv="28954" tmdbseason="1" tmdboffset="6">
     <name>The Hakkenden: Shin Shou</name>
   </anime>
   <anime anidbid="3354" tvdbid="OVA" tmdbid="383527" imdbid="tt1977699">
@@ -22697,7 +22697,7 @@
   <anime anidbid="9328" tvdbid="267433" defaulttvdbseason="1" tmdbtv="57778" tmdbseason="1">
     <name>RDG: Red Data Girl</name>
   </anime>
-  <anime anidbid="9330" tvdbid="257890" defaulttvdbseason="2" tmdbtv="45982" tmdbseason="2">
+  <anime anidbid="9330" tvdbid="257890" defaulttvdbseason="2" tmdbtv="45982" tmdbseason="1" tmdboffset="13">
     <name>AKB0048 Next Stage</name>
     <supplemental-info>
       <studio>Satelight</studio>
@@ -24048,7 +24048,7 @@
   <anime anidbid="9948" tvdbid="272313" defaulttvdbseason="1" tmdbtv="108911" tmdbseason="1">
     <name>Megane Bu!</name>
   </anime>
-  <anime anidbid="9949" tvdbid="268289" defaulttvdbseason="2" tmdbtv="52896" tmdbseason="2">
+  <anime anidbid="9949" tvdbid="268289" defaulttvdbseason="2" tmdbtv="52896" tmdbseason="1" tmdboffset="12">
     <name>Kakumeiki Valvrave (2013)</name>
   </anime>
   <anime anidbid="9950" tvdbid="247788" defaulttvdbseason="0" tmdbtv="42554" tmdbseason="0">
@@ -26682,7 +26682,7 @@
   <anime anidbid="11295" tvdbid="297413" defaulttvdbseason="1" tmdbtv="63631" tmdbseason="1">
     <name>Chu Feng: Bee</name>
   </anime>
-  <anime anidbid="11318" tvdbid="294001" defaulttvdbseason="2" tmdbtv="63085" tmdbseason="2">
+  <anime anidbid="11318" tvdbid="294001" defaulttvdbseason="2" tmdbtv="63085" tmdbseason="1" tmdboffset="26">
     <name>Ushio to Tora (2016)</name>
   </anime>
   <anime anidbid="11321" tvdbid="299499" defaulttvdbseason="1" tmdbtv="66113" tmdbseason="1">
@@ -27310,7 +27310,7 @@
   <anime anidbid="11834" tvdbid="311832" defaulttvdbseason="1" tmdbtv="99957" tmdbseason="1">
     <name>Rilu Rilu Fairilu: Yousei no Door</name>
   </anime>
-  <anime anidbid="11836" tvdbid="299491" defaulttvdbseason="2" tmdbtv="65932" tmdbseason="2">
+  <anime anidbid="11836" tvdbid="299491" defaulttvdbseason="2" tmdbtv="65932" tmdbseason="1" tmdboffset="13">
     <name>Concrete Revolutio: Choujin Gensou - The Last Song</name>
   </anime>
   <anime anidbid="11839" tvdbid="71863" defaulttvdbseason="0" episodeoffset="42" tmdbtv="31572" tmdbseason="0">
@@ -27703,7 +27703,7 @@
   <anime anidbid="12042" tvdbid="317436" defaulttvdbseason="1" tmdbtv="68173" tmdbseason="1">
     <name>Dre-Fes!</name>
   </anime>
-  <anime anidbid="12043" tvdbid="304106" defaulttvdbseason="2" tmdbtv="65210" tmdbseason="2">
+  <anime anidbid="12043" tvdbid="304106" defaulttvdbseason="2" tmdbtv="65210" tmdbseason="1" tmdboffset="12">
     <name>Bubuki Buranki: Hoshi no Kyojin</name>
   </anime>
   <anime anidbid="12044" tvdbid="313487" defaulttvdbseason="1" tmdbtv="67628" tmdbseason="1">
@@ -27718,7 +27718,7 @@
   <anime anidbid="12047" tvdbid="284131" defaulttvdbseason="0" episodeoffset="3" tmdbtv="62104" tmdbseason="0" tmdboffset="3">
     <name>Nanatsu no Taizai: Seisen no Shirushi</name>
   </anime>
-  <anime anidbid="12048" tvdbid="299497" defaulttvdbseason="2" tmdbtv="64375" tmdbseason="2">
+  <anime anidbid="12048" tvdbid="299497" defaulttvdbseason="2" tmdbtv="64375" tmdbseason="1" tmdboffset="25">
     <name>Kidou Senshi Gundam: Tekketsu no Orphans (2016)</name>
   </anime>
   <anime anidbid="12051" tvdbid="259675" defaulttvdbseason="2" tmdbtv="45844" tmdbseason="2">
@@ -28387,7 +28387,7 @@
   <anime anidbid="12548" tvdbid="321496" defaulttvdbseason="1" tmdbtv="69453" tmdbseason="1">
     <name>Koro-sensei Quest! (2016)</name>
   </anime>
-  <anime anidbid="12549" tvdbid="305171" defaulttvdbseason="2" tmdbtv="64809" tmdbseason="2">
+  <anime anidbid="12549" tvdbid="305171" defaulttvdbseason="2" tmdbtv="64809" tmdbseason="1" tmdboffset="4">
     <name>Kidou Senshi Gundam: Thunderbolt (2017)</name>
   </anime>
   <anime anidbid="12550" tvdbid="319995" defaulttvdbseason="1" tmdbtv="69298" tmdbseason="1">
@@ -28671,7 +28671,7 @@
   <anime anidbid="12731" tvdbid="332992" defaulttvdbseason="1" tmdbtv="74086" tmdbseason="1">
     <name>Dynamic Chord</name>
   </anime>
-  <anime anidbid="12737" tvdbid="282059" defaulttvdbseason="4" tmdbtv="67627" tmdbseason="4">
+  <anime anidbid="12737" tvdbid="282059" defaulttvdbseason="4" tmdbtv="67627" tmdbseason="2">
     <name>Idol Time PriPara</name>
   </anime>
   <anime anidbid="12738" tvdbid="movie" tmdbid="436120" imdbid="tt6452332">
@@ -30579,7 +30579,7 @@
   <anime anidbid="14229" tvdbid="354171" defaulttvdbseason="1" tmdbtv="83104" tmdbseason="1" imdbid="tt8731478">
     <name>Mahou Shoujo Tokushusen Asuka</name>
   </anime>
-  <anime anidbid="14230" tvdbid="305075" defaulttvdbseason="2" tmdbtv="65931" tmdbseason="2">
+  <anime anidbid="14230" tvdbid="305075" defaulttvdbseason="2" tmdbtv="65931" tmdbseason="1" tmdboffset="24">
     <name>Bungou Stray Dogs (2019)</name>
     <supplemental-info>
       <studio>Bones</studio>
@@ -30690,7 +30690,7 @@
   <anime anidbid="14371" tvdbid="336973" defaulttvdbseason="2" tmdbtv="74381" tmdbseason="2">
     <name>Pingu in the City (2018)</name>
   </anime>
-  <anime anidbid="14381" tvdbid="352569" defaulttvdbseason="2" tmdbtv="83451" tmdbseason="2">
+  <anime anidbid="14381" tvdbid="352569" defaulttvdbseason="2" tmdbtv="83451" tmdbseason="1" tmdboffset="10">
     <name>Hangyaku-sei Million Arthur (2019)</name>
   </anime>
   <anime anidbid="14386" tvdbid="366702" defaulttvdbseason="1" tmdbtv="91026" tmdbseason="1">
@@ -31910,7 +31910,7 @@
   <anime anidbid="15216" tvdbid="387027" defaulttvdbseason="1" tmdbtv="101972" tmdbseason="1">
     <name>Kimi to Boku no Saigo no Senjou, Arui wa Sekai ga Hajimaru Seisen</name>
   </anime>
-  <anime anidbid="15229" tvdbid="356032" defaulttvdbseason="2" episodeoffset="0" tmdbtv="85940" tmdbseason="2" tmdboffset="0">
+  <anime anidbid="15229" tvdbid="356032" defaulttvdbseason="2" episodeoffset="0" tmdbtv="85940" tmdbseason="1" tmdboffset="12">
     <name>7 Seeds (2020)</name>
   </anime>
   <anime anidbid="15230" tvdbid="402231" defaulttvdbseason="1" tmdbtv="112010" tmdbseason="1">
@@ -32858,7 +32858,7 @@
   <anime anidbid="15875" tvdbid="398544" defaulttvdbseason="1" tmdbtv="113808" tmdbseason="1">
     <name>Seirei Gensouki</name>
   </anime>
-  <anime anidbid="15876" tvdbid="368565" defaulttvdbseason="2" tmdbtv="93653" tmdbseason="2">
+  <anime anidbid="15876" tvdbid="368565" defaulttvdbseason="2" tmdbtv="93653" tmdbseason="1" tmdboffset="12">
     <name>Kyokou Suiri Season 2</name>
   </anime>
   <anime anidbid="15878" tvdbid="hentai">
@@ -33749,7 +33749,7 @@
   <anime anidbid="16734" tvdbid="318271" defaulttvdbseason="2" tmdbtv="68455" tmdbseason="2">
     <name>Getsuyoubi no Tawawa 2</name>
   </anime>
-  <anime anidbid="16755" tvdbid="398555" defaulttvdbseason="2" tmdbtv="117992" tmdbseason="2">
+  <anime anidbid="16755" tvdbid="398555" defaulttvdbseason="2" tmdbtv="117992" tmdbseason="1" tmdboffset="12">
     <name>Shinigami Bocchan to Kuro Maid (2023)</name>
   </anime>
   <anime anidbid="16776" tvdbid="352408" defaulttvdbseason="0" episodeoffset="8" tmdbid="876792" imdbid="tt15467380">
@@ -33939,7 +33939,7 @@
   <anime anidbid="16963" tvdbid="284131" defaulttvdbseason="0" episodeoffset="26" tmdbid="989937,1064835" imdbid="tt17677744,tt25010142">
     <name>Nanatsu no Taizai: Ensa no Edinburgh</name>
   </anime>
-  <anime anidbid="16965" tvdbid="305075" defaulttvdbseason="3" tmdbtv="65931" tmdbseason="3">
+  <anime anidbid="16965" tvdbid="305075" defaulttvdbseason="3" tmdbtv="65931" tmdbseason="1" tmdboffset="36">
     <name>Bungou Stray Dogs (2023)</name>
   </anime>
   <anime anidbid="16966" tvdbid="412312" defaulttvdbseason="1" tmdbtv="138180" tmdbseason="1">
@@ -34023,7 +34023,7 @@
   <anime anidbid="17026" tvdbid="movie" tmdbid="913001">
     <name>Yaneura no Rudger</name>
   </anime>
-  <anime anidbid="17027" tvdbid="402182" defaulttvdbseason="2" tmdbtv="129553" tmdbseason="2">
+  <anime anidbid="17027" tvdbid="402182" defaulttvdbseason="2" tmdbtv="129553" tmdbseason="1" tmdboffset="13">
     <name>Megaton-kyuu Musashi Cross</name>
   </anime>
   <anime anidbid="17028" tvdbid="movie" tmdbid="955666" imdbid="tt16410438">
@@ -34080,7 +34080,7 @@
   <anime anidbid="17072" tvdbid="402412" defaulttvdbseason="2" tmdbtv="123876" tmdbseason="2">
     <name>Komi-san wa, Komyushou Desu. (2022)</name>
   </anime>
-  <anime anidbid="17073" tvdbid="402231" defaulttvdbseason="2" tmdbtv="112010" tmdbseason="2">
+  <anime anidbid="17073" tvdbid="402231" defaulttvdbseason="2" tmdbtv="112010" tmdbseason="1" tmdboffset="12">
     <name>Muv-Luv Alternative (2022)</name>
   </anime>
   <anime anidbid="17074" tvdbid="hentai">
@@ -34209,7 +34209,7 @@
   <anime anidbid="17178" tvdbid="415681" defaulttvdbseason="1" tmdbtv="156911" tmdbseason="1">
     <name>Onipan!</name>
   </anime>
-  <anime anidbid="17183" tvdbid="388645" defaulttvdbseason="2" tmdbtv="104711" tmdbseason="2">
+  <anime anidbid="17183" tvdbid="388645" defaulttvdbseason="2" tmdbtv="104711" tmdbseason="1" tmdboffset="25">
     <name>Edens Zero (2023)</name>
   </anime>
   <anime anidbid="17189" tvdbid="416145" defaulttvdbseason="1" tmdbtv="157345" tmdbseason="1">
@@ -34614,7 +34614,7 @@
   <anime anidbid="17480" tvdbid="421583" defaulttvdbseason="1" tmdbtv="204635" tmdbseason="1">
     <name>Chi. Chikyuu no Undou ni Tsuite</name>
   </anime>
-  <anime anidbid="17481" tvdbid="411914" defaulttvdbseason="2" tmdbtv="137390" tmdbseason="2">
+  <anime anidbid="17481" tvdbid="411914" defaulttvdbseason="2" tmdbtv="137390" tmdbseason="1" tmdboffset="13">
     <name>Birdie Wing: Golf Girls' Story (2023)</name>
   </anime>
   <anime anidbid="17483" tvdbid="hentai">
@@ -34821,13 +34821,13 @@
   <anime anidbid="17629" tvdbid="380654" defaulttvdbseason="3" tmdbtv="96316" tmdbseason="1" tmdboffset="24">
     <name>Kanojo, Okarishimasu (2023)</name>
   </anime>
-  <anime anidbid="17630" tvdbid="401233" defaulttvdbseason="2" tmdbtv="123249" tmdbseason="2">
+  <anime anidbid="17630" tvdbid="401233" defaulttvdbseason="2" tmdbtv="123249" tmdbseason="1" tmdboffset="12">
     <name>Sono Bisque Doll wa Koi o Suru (2025)</name>
   </anime>
   <anime anidbid="17632" tvdbid="425478" defaulttvdbseason="1" tmdbtv="210511" tmdbseason="1">
     <name>Nijiyon Animation</name>
   </anime>
-  <anime anidbid="17633" tvdbid="397280" defaulttvdbseason="2" tmdbtv="118017" tmdbseason="2">
+  <anime anidbid="17633" tvdbid="397280" defaulttvdbseason="2" tmdbtv="118017" tmdbseason="1" tmdboffset="12">
     <name>Tokyo Mew Mew New (2023)</name>
   </anime>
   <anime anidbid="17634" tvdbid="71863" defaulttvdbseason="0" episodeoffset="51" tmdbtv="31572" tmdbseason="0" tmdboffset="51">
@@ -35163,7 +35163,7 @@
   <anime anidbid="17812" tvdbid="415677" defaulttvdbseason="2" tmdbtv="156898" tmdbseason="2">
     <name>Bastard!! Ankoku no Hakaishin: Jigoku no Chinkonka Hen</name>
   </anime>
-  <anime anidbid="17814" tvdbid="419448" defaulttvdbseason="2" tmdbtv="199928" tmdbseason="2">
+  <anime anidbid="17814" tvdbid="419448" defaulttvdbseason="2" tmdbtv="199928" tmdbseason="1" tmdboffset="30">
     <name>Yoru wa Neko to Issho (2023)</name>
   </anime>
   <anime anidbid="17815" tvdbid="429536" defaulttvdbseason="1" tmdbtv="218146" tmdbseason="1">
@@ -35332,7 +35332,7 @@
   <anime anidbid="17915" tvdbid="427239" defaulttvdbseason="1" episodeoffset="12" tmdbtv="214540" tmdbseason="1" tmdboffset="12">
     <name>Dead Mount Death Play (2023)</name>
   </anime>
-  <anime anidbid="17916" tvdbid="402607" defaulttvdbseason="2" tmdbtv="156688" tmdbseason="2">
+  <anime anidbid="17916" tvdbid="402607" defaulttvdbseason="2" tmdbtv="156688" tmdbseason="1" tmdboffset="10">
     <name>Hikari no Ou (2024)</name>
   </anime>
   <anime anidbid="17918" tvdbid="432624" defaulttvdbseason="1" tmdbtv="248086" tmdbseason="1">
@@ -35413,13 +35413,13 @@
   <anime anidbid="17957" tvdbid="404525" defaulttvdbseason="2" tmdbtv="194665" tmdbseason="2">
     <name>High Card (2024)</name>
   </anime>
-  <anime anidbid="17958" tvdbid="412626" defaulttvdbseason="2" tmdbtv="138948" tmdbseason="2">
+  <anime anidbid="17958" tvdbid="412626" defaulttvdbseason="2" tmdbtv="138948" tmdbseason="1" tmdboffset="12">
     <name>Mononogatari (2023)</name>
   </anime>
   <anime anidbid="17959" tvdbid="434783" defaulttvdbseason="1" tmdbtv="229606" tmdbseason="1">
     <name>Gundam Build Metaverse</name>
   </anime>
-  <anime anidbid="17962" tvdbid="305075" defaulttvdbseason="3" episodeoffset="13" tmdbtv="65931" tmdbseason="3" tmdboffset="13">
+  <anime anidbid="17962" tvdbid="305075" defaulttvdbseason="3" episodeoffset="13" tmdbtv="65931" tmdbseason="1" tmdboffset="49">
     <name>Bungou Stray Dogs (2023) TV</name>
   </anime>
   <anime anidbid="17963" tvdbid="433088" defaulttvdbseason="1" tmdbtv="223500" tmdbseason="1">
@@ -35437,7 +35437,7 @@
   <anime anidbid="17969" tvdbid="393478" defaulttvdbseason="3" tmdbtv="105009" tmdbseason="1" tmdboffset="36">
     <name>Tokyo Revengers: Tenjiku Hen</name>
   </anime>
-  <anime anidbid="17979" tvdbid="415821" defaulttvdbseason="2" tmdbtv="194986" tmdbseason="2">
+  <anime anidbid="17979" tvdbid="415821" defaulttvdbseason="2" tmdbtv="194986" tmdbseason="1" tmdboffset="12">
     <name>Spy Kyoushitsu (2023)</name>
   </anime>
   <anime anidbid="17981" tvdbid="433560" defaulttvdbseason="1" tmdbtv="224207" tmdbseason="1">
@@ -35578,7 +35578,7 @@
   <anime anidbid="18082" tvdbid="436603" defaulttvdbseason="1" tmdbtv="229443" tmdbseason="1">
     <name>Hime-sama "Goumon" no Jikan Desu</name>
   </anime>
-  <anime anidbid="18083" tvdbid="427074" defaulttvdbseason="2" tmdbtv="214264" tmdbseason="2">
+  <anime anidbid="18083" tvdbid="427074" defaulttvdbseason="2" tmdbtv="214264" tmdbseason="1" tmdboffset="12">
     <name>Kizuna no Allele (2023)</name>
   </anime>
   <anime anidbid="18086" tvdbid="421069" defaulttvdbseason="2" tmdbtv="203737" tmdbseason="1" tmdboffset="11">
@@ -35788,7 +35788,7 @@
   <anime anidbid="18204" tvdbid="423121" defaulttvdbseason="2" tmdbtv="207564" tmdbseason="2">
     <name>Jidouhanbaiki ni Umarekawatta Ore wa Meikyuu o Samayou 2nd Season</name>
   </anime>
-  <anime anidbid="18205" tvdbid="418665" defaulttvdbseason="2" tmdbtv="196944" tmdbseason="2">
+  <anime anidbid="18205" tvdbid="418665" defaulttvdbseason="2" tmdbtv="196944" tmdbseason="1" tmdboffset="12">
     <name>Watashi no Shiawase na Kekkon (2025)</name>
   </anime>
   <anime anidbid="18206" tvdbid="424779" defaulttvdbseason="1" episodeoffset="12" tmdbtv="210181" tmdbseason="1" tmdboffset="12">
@@ -35809,7 +35809,7 @@
   <anime anidbid="18211" tvdbid="467401" defaulttvdbseason="1" tmdbtv="250008" tmdbseason="1">
     <name>Tenkou-saki no Seiso Karen na Bishoujo ga, Mukashi Danshi to Omotte Issho ni Asonda Osananajimi Datta Ken</name>
   </anime>
-  <anime anidbid="18213" tvdbid="398555" defaulttvdbseason="3" tmdbtv="117992" tmdbseason="3">
+  <anime anidbid="18213" tvdbid="398555" defaulttvdbseason="3" tmdbtv="117992" tmdbseason="1" tmdboffset="24">
     <name>Shinigami Bocchan to Kuro Maid (2024)</name>
   </anime>
   <anime anidbid="18216" tvdbid="440215" defaulttvdbseason="1" tmdbtv="235978" tmdbseason="1">
@@ -35905,7 +35905,7 @@
   <anime anidbid="18271" tvdbid="442054" defaulttvdbseason="1" tmdbtv="239158" tmdbseason="1">
     <name>Na Nare Hana Nare</name>
   </anime>
-  <anime anidbid="18272" tvdbid="438685" defaulttvdbseason="2" tmdbtv="233408" tmdbseason="2">
+  <anime anidbid="18272" tvdbid="438685" defaulttvdbseason="2" tmdbtv="233408" tmdbseason="1" tmdboffset="4">
     <name>Houkago Shounen Hanako-kun (2024)</name>
   </anime>
   <anime anidbid="18275" tvdbid="442145" defaulttvdbseason="1" tmdbtv="239287" tmdbseason="1">
@@ -35998,7 +35998,7 @@
   <anime anidbid="18321" tvdbid="443404" defaulttvdbseason="1" tmdbtv="259788" tmdbseason="1">
     <name>Youkai Gakkou no Sensei Hajimemashita!</name>
   </anime>
-  <anime anidbid="18323" tvdbid="413578" defaulttvdbseason="2" tmdbtv="210879" tmdbseason="2">
+  <anime anidbid="18323" tvdbid="413578" defaulttvdbseason="2" tmdbtv="210879" tmdbseason="1" tmdboffset="24">
     <name>Rurouni Kenshin: Meiji Kenkaku Romantan - Kyoto Douran</name>
   </anime>
   <anime anidbid="18324" tvdbid="397934" defaulttvdbseason="0" tmdbid="1218925" imdbid="tt30472557">
@@ -36010,10 +36010,10 @@
   <anime anidbid="18328" tvdbid="426432" defaulttvdbseason="2" tmdbtv="221165" tmdbseason="2">
     <name>Hyakushou Kizoku 2nd Season</name>
   </anime>
-  <anime anidbid="18329" tvdbid="425474" defaulttvdbseason="2" tmdbtv="211709" tmdbseason="2">
+  <anime anidbid="18329" tvdbid="425474" defaulttvdbseason="2" tmdbtv="211709" tmdbseason="1" tmdboffset="12">
     <name>Shy (2024)</name>
   </anime>
-  <anime anidbid="18334" tvdbid="432749" defaulttvdbseason="2" tmdbtv="222798" tmdbseason="2">
+  <anime anidbid="18334" tvdbid="432749" defaulttvdbseason="2" tmdbtv="222798" tmdbseason="1" tmdboffset="12">
     <name>Kamierabi (2024)</name>
   </anime>
   <anime anidbid="18336" tvdbid="355774" defaulttvdbseason="4" tmdbtv="86031" tmdbseason="4">
@@ -36031,7 +36031,7 @@
   <anime anidbid="18347" tvdbid="425478" defaulttvdbseason="2" tmdbtv="210511" tmdbseason="2">
     <name>Nijiyon Animation 2</name>
   </anime>
-  <anime anidbid="18350" tvdbid="427919" defaulttvdbseason="2" tmdbtv="216523" tmdbseason="2">
+  <anime anidbid="18350" tvdbid="427919" defaulttvdbseason="2" tmdbtv="216523" tmdbseason="1" tmdboffset="13">
     <name>Kamonohashi Ron no Kindan Suiri 2nd Season</name>
   </anime>
   <anime anidbid="18354" tvdbid="444577" defaulttvdbseason="1" tmdbtv="245884" tmdbseason="1">
@@ -36182,7 +36182,7 @@
   <anime anidbid="18502" tvdbid="movie" tmdbid="1030588">
     <name>Bakeneko Anzu-chan</name>
   </anime>
-  <anime anidbid="18504" tvdbid="419448" defaulttvdbseason="3" tmdbtv="199928" tmdbseason="3">
+  <anime anidbid="18504" tvdbid="419448" defaulttvdbseason="3" tmdbtv="199928" tmdbseason="1" tmdboffset="60">
     <name>Yoru wa Neko to Issho (2024)</name>
   </anime>
   <anime anidbid="18505" tvdbid="movie" tmdbid="1279788">
@@ -36266,10 +36266,10 @@
   <anime anidbid="18557" tvdbid="movie" tmdbid="1263421">
     <name>Hanma Baki VS Kengan Ashura</name>
   </anime>
-  <anime anidbid="18558" tvdbid="420018" defaulttvdbseason="2" tmdbtv="218843" tmdbseason="2">
+  <anime anidbid="18558" tvdbid="420018" defaulttvdbseason="2" tmdbtv="218843" tmdbseason="1" tmdboffset="24">
     <name>Nanatsu no Taizai: Mokushiroku no Yonkishi (2024)</name>
   </anime>
-  <anime anidbid="18559" tvdbid="429825" defaulttvdbseason="2" tmdbtv="218493" tmdbseason="2">
+  <anime anidbid="18559" tvdbid="429825" defaulttvdbseason="2" tmdbtv="218493" tmdbseason="1" tmdboffset="12">
     <name>Kekkon Yubiwa Monogatari II</name>
   </anime>
   <anime anidbid="18561" tvdbid="248035" defaulttvdbseason="4" tmdbtv="38464" tmdbseason="4">
@@ -36284,7 +36284,7 @@
   <anime anidbid="18564" tvdbid="movie" tmdbid="1266536">
     <name>Gekijouban SutoPuri: Hajimari no Monogatari - Strawberry School Festival!!!</name>
   </anime>
-  <anime anidbid="18566" tvdbid="436603" defaulttvdbseason="2" tmdbtv="229443" tmdbseason="2">
+  <anime anidbid="18566" tvdbid="436603" defaulttvdbseason="2" tmdbtv="229443" tmdbseason="1" tmdboffset="12">
     <name>Hime-sama "Goumon" no Jikan Desu (2026)</name>
   </anime>
   <anime anidbid="18569" tvdbid="hentai">
@@ -36489,7 +36489,7 @@
   <anime anidbid="18712" tvdbid="451596" defaulttvdbseason="1" tmdbtv="270474" tmdbseason="1">
     <name>Fuguu-shoku "Kanteishi" ga Jitsu wa Saikyou Datta</name>
   </anime>
-  <anime anidbid="18713" tvdbid="428352" defaulttvdbseason="2" tmdbtv="216272" tmdbseason="2">
+  <anime anidbid="18713" tvdbid="428352" defaulttvdbseason="2" tmdbtv="216272" tmdbseason="1" tmdboffset="12">
     <name>Unnamed Memory Act.2</name>
   </anime>
   <anime anidbid="18715" tvdbid="445259" defaulttvdbseason="1" tmdbtv="270657" tmdbseason="1">
@@ -36516,7 +36516,7 @@
   <anime anidbid="18724" tvdbid="movie" tmdbid="1310672">
     <name>Fuuto Tantei: Kamen Rider Skull no Shouzou</name>
   </anime>
-  <anime anidbid="18725" tvdbid="428030" defaulttvdbseason="2" tmdbtv="215799" tmdbseason="2">
+  <anime anidbid="18725" tvdbid="428030" defaulttvdbseason="2" tmdbtv="215799" tmdbseason="1" tmdboffset="12">
     <name>Sentai Dai Shikkaku (2025)</name>
   </anime>
   <anime anidbid="18726" tvdbid="movie" tmdbid="1313216">
@@ -36708,10 +36708,10 @@
   <anime anidbid="18859" tvdbid="454330" defaulttvdbseason="1" tmdbtv="271649" tmdbseason="1">
     <name>Ruri no Houseki</name>
   </anime>
-  <anime anidbid="18862" tvdbid="427299" defaulttvdbseason="2" tmdbtv="214587" tmdbseason="2">
+  <anime anidbid="18862" tvdbid="427299" defaulttvdbseason="2" tmdbtv="214587" tmdbseason="1" tmdboffset="10">
     <name>Bye Bye, Earth (2025)</name>
   </anime>
-  <anime anidbid="18864" tvdbid="444609" defaulttvdbseason="2" tmdbtv="243501" tmdbseason="2">
+  <anime anidbid="18864" tvdbid="444609" defaulttvdbseason="2" tmdbtv="243501" tmdbseason="1" tmdboffset="10">
     <name>Shoushimin Series (2025)</name>
   </anime>
   <anime anidbid="18865" tvdbid="303867" defaulttvdbseason="0" episodeoffset="5" tmdbtv="65844" tmdbseason="0" tmdboffset="5">
@@ -36738,7 +36738,7 @@
   <anime anidbid="18874" tvdbid="454726" defaulttvdbseason="1" tmdbtv="272118" tmdbseason="1">
     <name>City the Animation</name>
   </anime>
-  <anime anidbid="18875" tvdbid="432505" defaulttvdbseason="2" tmdbtv="236000" tmdbseason="2">
+  <anime anidbid="18875" tvdbid="432505" defaulttvdbseason="2" tmdbtv="236000" tmdbseason="1" tmdboffset="11">
     <name>Kinnikuman: Perfect Origin Hen (2025)</name>
   </anime>
   <anime anidbid="18876" tvdbid="417147" defaulttvdbseason="2" tmdbtv="229676" tmdbseason="2">
@@ -36984,7 +36984,7 @@
   <anime anidbid="19071" tvdbid="414207" defaulttvdbseason="3" tmdbtv="154526" tmdbseason="1" tmdboffset="24">
     <name>MF Ghost 3rd Season</name>
   </anime>
-  <anime anidbid="19072" tvdbid="443345" defaulttvdbseason="2" tmdbtv="241811" tmdbseason="2">
+  <anime anidbid="19072" tvdbid="443345" defaulttvdbseason="2" tmdbtv="241811" tmdbseason="1" tmdboffset="12">
     <name>Puniru wa Kawaii Slime (2025)</name>
   </anime>
   <anime anidbid="19073" tvdbid="movie" tmdbid="1406657" imdbid="tt35114460">
@@ -37374,7 +37374,7 @@
   <anime anidbid="19420" tvdbid="426528" defaulttvdbseason="2" tmdbtv="213326" tmdbseason="2">
     <name>Higeki no Genkyou to Naru Saikyou Gedou Last Boss Joou wa Tami no Tame ni Tsukushimasu. Season 2</name>
   </anime>
-  <anime anidbid="19423" tvdbid="458058" defaulttvdbseason="2" tmdbtv="280110" tmdbseason="2">
+  <anime anidbid="19423" tvdbid="458058" defaulttvdbseason="2" tmdbtv="280110" tmdbseason="1" tmdboffset="13">
     <name>Vigilante: Boku no Hero Academia Illegals (2026)</name>
   </anime>
   <anime anidbid="19426" tvdbid="271591" defaulttvdbseason="15" tmdbtv="56559" tmdbseason="15">
