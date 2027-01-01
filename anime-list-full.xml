@@ -37200,7 +37200,7 @@
   <anime anidbid="19248" tvdbid="355774" defaulttvdbseason="4" episodeoffset="12" tmdbtv="86031" tmdbseason="4" tmdboffset="12">
     <name>Dr. Stone: Science Future (2025)</name>
   </anime>
-  <anime anidbid="19249" tvdbid="429934" defaulttvdbseason="2" tmdbtv="207347" tmdbseason="2">
+  <anime anidbid="19249" tvdbid="429934" defaulttvdbseason="2" tmdbtv="207347" tmdbseason="1" tmdboffset="24">
     <name>Ao no Hako (2026)</name>
   </anime>
   <anime anidbid="19250" tvdbid="446692" defaulttvdbseason="2" tmdbtv="258680" tmdbseason="1" tmdboffset="12">
@@ -38123,5 +38123,8 @@
   </anime>
   <anime anidbid="20618" tvdbid="486528" defaulttvdbseason="1" tmdbtv="297921" tmdbseason="1">
     <name>Xue Zhong Han Dao Xing</name>
+  </anime>
+  <anime anidbid="20647" tvdbid="429934" defaulttvdbseason="3" tmdbtv="207347" tmdbseason="1" tmdboffset="36">
+    <name>Ao no Hako Season 3</name>
   </anime>
 </anime-list>
